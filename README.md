@@ -237,4 +237,4 @@ Ph.D. Candidate in Cybersecurity
 Department of Software Engineering  
 Addis Ababa Science and Technology University  
 Addis Ababa, Ethiopia  
-Email: aniamw.kerie@kue.edu.et 
+Email: animaw.kerie@kue.edu.et 
