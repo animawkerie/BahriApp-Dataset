@@ -1,0 +1,411 @@
+modality,column,device_grade,distinct_values_corpus,pct_participants_constant,n_participants_uniquely_identified,pct_participants_uniquely_identified,dead_column,near_categorical_code,levels_threshold
+swipe,SN Swipe Acceleration_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Acceleration_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Acceleration_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Acceleration_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Acceleration_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_mean,behaviour,2759,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_median,behaviour,486,0.0,57,79.167,False,False,16
+swipe,SN Swipe Duration_min,behaviour,177,0.0,17,23.611,False,False,16
+swipe,SN Swipe Duration_max,behaviour,481,0.0,59,81.944,False,False,16
+swipe,SN Swipe Finger Movement Variability_mean,pixel_scale,51,76.389,25,34.722,False,False,16
+swipe,SN Swipe Finger Movement Variability_std,pixel_scale,2,98.611,1,1.389,False,True,16
+swipe,SN Swipe Finger Movement Variability_median,pixel_scale,41,95.833,25,34.722,False,False,16
+swipe,SN Swipe Finger Movement Variability_min,pixel_scale,42,94.444,25,34.722,False,False,16
+swipe,SN Swipe Finger Movement Variability_max,pixel_scale,41,95.833,25,34.722,False,False,16
+swipe,SN Swipe Finger Orientation_mean,behaviour,51,76.389,25,34.722,False,False,16
+swipe,SN Swipe Finger Orientation_std,behaviour,2,98.611,1,1.389,False,True,16
+swipe,SN Swipe Finger Orientation_median,behaviour,41,95.833,25,34.722,False,False,16
+swipe,SN Swipe Finger Orientation_min,behaviour,42,94.444,25,34.722,False,False,16
+swipe,SN Swipe Finger Orientation_max,behaviour,41,95.833,25,34.722,False,False,16
+swipe,SN Swipe Jerk_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Jerk_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Jerk_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Jerk_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Jerk_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,SN Swipe Time of Day Impact_mean,behaviour,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Time of Day Impact_std,behaviour,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Time of Day Impact_median,behaviour,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Time of Day Impact_min,behaviour,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Time of Day Impact_max,behaviour,1,100.0,0,0.0,True,True,16
+swipe,Screen Proportional Swipe Area Coverage_mean,screen_geometry,56,65.278,28,38.889,False,False,16
+swipe,Screen Proportional Swipe Area Coverage_std,screen_geometry,2,98.611,1,1.389,False,True,16
+swipe,Screen Proportional Swipe Area Coverage_median,screen_geometry,41,95.833,25,34.722,False,False,16
+swipe,Screen Proportional Swipe Area Coverage_min,screen_geometry,41,95.833,25,34.722,False,False,16
+swipe,Screen Proportional Swipe Area Coverage_max,screen_geometry,42,94.444,25,34.722,False,False,16
+swipe,acceleration_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,acceleration_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,acceleration_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,acceleration_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,acceleration_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,angle_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,angle_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,angle_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,angle_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,angle_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,areaCoverage_mean,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_std,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_median,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_min,screen_geometry,3010,0.0,72,100.0,False,False,16
+swipe,areaCoverage_max,screen_geometry,3010,0.0,72,100.0,False,False,16
+swipe,deceleration_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,deceleration_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,distance_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,distance_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,duration_mean,behaviour,2150,0.0,72,100.0,False,False,16
+swipe,duration_std,behaviour,3003,0.0,72,100.0,False,False,16
+swipe,duration_median,behaviour,365,0.0,41,56.944,False,False,16
+swipe,duration_min,behaviour,177,0.0,17,23.611,False,False,16
+swipe,duration_max,behaviour,481,0.0,59,81.944,False,False,16
+swipe,endX_mean,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endX_std,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endX_median,screen_geometry,2992,0.0,72,100.0,False,False,16
+swipe,endX_min,screen_geometry,2939,0.0,72,100.0,False,False,16
+swipe,endX_max,screen_geometry,2995,0.0,72,100.0,False,False,16
+swipe,endY_mean,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endY_std,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endY_median,screen_geometry,2982,0.0,72,100.0,False,False,16
+swipe,endY_min,screen_geometry,2989,0.0,72,100.0,False,False,16
+swipe,endY_max,screen_geometry,2966,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,initialX_mean,screen_geometry,2989,0.0,72,100.0,False,False,16
+swipe,initialX_std,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,initialX_median,screen_geometry,2543,0.0,72,100.0,False,False,16
+swipe,initialX_min,screen_geometry,2471,0.0,72,100.0,False,False,16
+swipe,initialX_max,screen_geometry,2115,0.0,72,100.0,False,False,16
+swipe,initialY_mean,screen_geometry,2978,0.0,72,100.0,False,False,16
+swipe,initialY_std,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,initialY_median,screen_geometry,2553,0.0,72,100.0,False,False,16
+swipe,initialY_min,screen_geometry,2297,0.0,72,100.0,False,False,16
+swipe,initialY_max,screen_geometry,2516,0.0,72,100.0,False,False,16
+swipe,jerk_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,jerk_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,jerk_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,jerk_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,jerk_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,movementVariability_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,movementVariability_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,speed_mean,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_std,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_median,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_min,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,speed_max,pixel_scale,3010,0.0,72,100.0,False,False,16
+swipe,straightness_mean,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,straightness_std,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,straightness_median,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,straightness_min,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,straightness_max,behaviour,3010,0.0,72,100.0,False,False,16
+swipe,timeOfDayImpact_mean,behaviour,1355,0.0,72,100.0,False,False,16
+swipe,timeOfDayImpact_std,behaviour,240,1.389,58,80.556,False,False,16
+swipe,timeOfDayImpact_median,behaviour,918,0.0,70,97.222,False,False,16
+swipe,timeOfDayImpact_min,behaviour,922,0.0,71,98.611,False,False,16
+swipe,timeOfDayImpact_max,behaviour,910,0.0,70,97.222,False,False,16
+swipe,SN Swipe Acceleration_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_iqr,behaviour,1307,0.0,72,100.0,False,False,16
+swipe,SN Swipe Finger Movement Variability_iqr,pixel_scale,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Finger Orientation_iqr,behaviour,1,100.0,0,0.0,True,True,16
+swipe,SN Swipe Jerk_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Time of Day Impact_iqr,behaviour,1,100.0,0,0.0,True,True,16
+swipe,Screen Proportional Swipe Area Coverage_iqr,screen_geometry,1,100.0,0,0.0,True,True,16
+swipe,acceleration_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,angle_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_iqr,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,duration_iqr,behaviour,637,0.0,62,86.111,False,False,16
+swipe,endX_iqr,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endY_iqr,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,initialX_iqr,screen_geometry,2798,0.0,72,100.0,False,False,16
+swipe,initialY_iqr,screen_geometry,2679,0.0,72,100.0,False,False,16
+swipe,jerk_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_iqr,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,straightness_iqr,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,timeOfDayImpact_iqr,behaviour,24,15.278,6,8.333,False,False,16
+swipe,SN Swipe Acceleration_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Finger Movement Variability_skew,pixel_scale,2,98.611,1,1.389,False,True,16
+swipe,SN Swipe Finger Orientation_skew,behaviour,2,98.611,1,1.389,False,True,16
+swipe,SN Swipe Jerk_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Time of Day Impact_skew,behaviour,1,100.0,0,0.0,True,True,16
+swipe,Screen Proportional Swipe Area Coverage_skew,screen_geometry,2,98.611,1,1.389,False,True,16
+swipe,acceleration_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,angle_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_skew,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,duration_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,endX_skew,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endY_skew,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,initialX_skew,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,initialY_skew,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,jerk_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_skew,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,straightness_skew,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,timeOfDayImpact_skew,behaviour,158,1.389,39,54.167,False,False,16
+swipe,SN Swipe Acceleration_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Angle_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Deceleration_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Duration_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Finger Movement Variability_kurt,pixel_scale,6,88.889,2,2.778,False,False,16
+swipe,SN Swipe Finger Orientation_kurt,behaviour,6,88.889,2,2.778,False,False,16
+swipe,SN Swipe Jerk_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Length_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Curvature_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Path Length_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Speed_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Straightness_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,SN Swipe Time of Day Impact_kurt,behaviour,1,100.0,0,0.0,True,True,16
+swipe,Screen Proportional Swipe Area Coverage_kurt,screen_geometry,9,43.056,2,2.778,False,False,16
+swipe,acceleration_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,angle_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,areaCoverage_kurt,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,deceleration_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,distance_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,duration_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,endX_kurt,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,endY_kurt,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,fingerOrientation_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,initialX_kurt,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,initialY_kurt,screen_geometry,3011,0.0,72,100.0,False,False,16
+swipe,jerk_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,movementVariability_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,speed_kurt,pixel_scale,3011,0.0,72,100.0,False,False,16
+swipe,straightness_kurt,behaviour,3011,0.0,72,100.0,False,False,16
+swipe,timeOfDayImpact_kurt,behaviour,297,0.0,65,90.278,False,False,16
+swipe,tod_hour_norm,clock,923,0.0,71,98.611,False,False,16
+swipe,tod_hour_sin,clock,882,0.0,71,98.611,False,False,16
+swipe,tod_hour_cos,clock,878,0.0,67,93.056,False,False,16
+swipe,tod_is_night,clock,2,54.167,0,0.0,False,False,16
+swipe,tod_weekday,clock,7,2.778,0,0.0,False,False,16
+tap,Latency_mean,behaviour,3010,0.0,90,100.0,False,False,16
+tap,Latency_std,behaviour,3463,0.0,90,100.0,False,False,16
+tap,Latency_median,behaviour,256,0.0,30,33.333,False,False,16
+tap,Latency_min,behaviour,117,0.0,11,12.222,False,False,16
+tap,Latency_max,behaviour,242,0.0,34,37.778,False,False,16
+tap,TapDuration_mean,behaviour,3026,0.0,90,100.0,False,False,16
+tap,TapDuration_std,behaviour,3460,0.0,90,100.0,False,False,16
+tap,TapDuration_median,behaviour,255,0.0,30,33.333,False,False,16
+tap,TapDuration_min,behaviour,118,0.0,12,13.333,False,False,16
+tap,TapDuration_max,behaviour,242,0.0,34,37.778,False,False,16
+tap,TapFinalGlobalLocationX_mean,screen_geometry,3478,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationX_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationX_median,screen_geometry,2483,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationX_min,screen_geometry,1693,0.0,84,93.333,False,False,16
+tap,TapFinalGlobalLocationX_max,screen_geometry,1685,0.0,81,90.0,False,False,16
+tap,TapFinalGlobalLocationY_mean,screen_geometry,3472,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_median,screen_geometry,2670,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_min,screen_geometry,1885,0.0,88,97.778,False,False,16
+tap,TapFinalGlobalLocationY_max,screen_geometry,1977,0.0,88,97.778,False,False,16
+tap,TapFinalLocalLocationX_mean,screen_geometry,3477,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_median,screen_geometry,2501,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_min,screen_geometry,2140,0.0,89,98.889,False,False,16
+tap,TapFinalLocalLocationX_max,screen_geometry,2095,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_mean,screen_geometry,3477,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_median,screen_geometry,2598,0.0,88,97.778,False,False,16
+tap,TapFinalLocalLocationY_min,screen_geometry,2386,0.0,89,98.889,False,False,16
+tap,TapFinalLocalLocationY_max,screen_geometry,2327,0.0,89,98.889,False,False,16
+tap,TapGlobalMovementX_mean,pixel_scale,2641,1.111,89,98.889,False,False,16
+tap,TapGlobalMovementX_std,pixel_scale,2710,1.111,89,98.889,False,False,16
+tap,TapGlobalMovementX_median,pixel_scale,282,45.556,37,41.111,False,False,16
+tap,TapGlobalMovementX_min,pixel_scale,1129,5.556,75,83.333,False,False,16
+tap,TapGlobalMovementX_max,pixel_scale,1175,1.111,78,86.667,False,False,16
+tap,TapGlobalMovementY_mean,pixel_scale,2589,1.111,88,97.778,False,False,16
+tap,TapGlobalMovementY_std,pixel_scale,2666,1.111,89,98.889,False,False,16
+tap,TapGlobalMovementY_median,pixel_scale,252,41.111,45,50.0,False,False,16
+tap,TapGlobalMovementY_min,pixel_scale,1080,1.111,76,84.444,False,False,16
+tap,TapGlobalMovementY_max,pixel_scale,1140,4.444,75,83.333,False,False,16
+tap,TapInitialGlobalLocationX_mean,screen_geometry,3477,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationX_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationX_median,screen_geometry,2496,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationX_min,screen_geometry,1693,0.0,86,95.556,False,False,16
+tap,TapInitialGlobalLocationX_max,screen_geometry,1698,0.0,88,97.778,False,False,16
+tap,TapInitialGlobalLocationY_mean,screen_geometry,3477,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_median,screen_geometry,2708,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_min,screen_geometry,1896,0.0,89,98.889,False,False,16
+tap,TapInitialGlobalLocationY_max,screen_geometry,2001,0.0,89,98.889,False,False,16
+tap,TapInitialLocalLocationX_mean,screen_geometry,3473,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_median,screen_geometry,2455,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_min,screen_geometry,2101,0.0,88,97.778,False,False,16
+tap,TapInitialLocalLocationX_max,screen_geometry,2042,0.0,87,96.667,False,False,16
+tap,TapInitialLocalLocationY_mean,screen_geometry,3478,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_median,screen_geometry,2604,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_min,screen_geometry,2347,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_max,screen_geometry,2285,0.0,89,98.889,False,False,16
+tap,TapLocalMovementX_mean,pixel_scale,2641,1.111,89,98.889,False,False,16
+tap,TapLocalMovementX_std,pixel_scale,2710,1.111,89,98.889,False,False,16
+tap,TapLocalMovementX_median,pixel_scale,274,44.444,41,45.556,False,False,16
+tap,TapLocalMovementX_min,pixel_scale,1108,5.556,74,82.222,False,False,16
+tap,TapLocalMovementX_max,pixel_scale,1184,1.111,77,85.556,False,False,16
+tap,TapLocalMovementY_mean,pixel_scale,2592,1.111,88,97.778,False,False,16
+tap,TapLocalMovementY_std,pixel_scale,2666,1.111,89,98.889,False,False,16
+tap,TapLocalMovementY_median,pixel_scale,239,45.556,41,45.556,False,False,16
+tap,TapLocalMovementY_min,pixel_scale,1070,1.111,79,87.778,False,False,16
+tap,TapLocalMovementY_max,pixel_scale,1142,4.444,72,80.0,False,False,16
+tap,TapRepeatRate/2Seconds_mean,behaviour,1459,0.0,82,91.111,False,False,16
+tap,TapRepeatRate/2Seconds_std,behaviour,2474,0.0,90,100.0,False,False,16
+tap,TapRepeatRate/2Seconds_median,behaviour,66,1.111,7,7.778,False,False,16
+tap,TapRepeatRate/2Seconds_min,behaviour,17,92.222,5,5.556,False,False,16
+tap,TapRepeatRate/2Seconds_max,behaviour,56,0.0,5,5.556,False,False,16
+tap,TapSpeed_mean,pixel_scale,116,73.333,19,21.111,False,False,16
+tap,TapSpeed_std,pixel_scale,141,73.333,23,25.556,False,False,16
+tap,TapSpeed_median,pixel_scale,3,95.556,0,0.0,False,True,16
+tap,TapSpeed_min,pixel_scale,2,95.556,0,0.0,False,True,16
+tap,TapSpeed_max,pixel_scale,2,73.333,0,0.0,False,False,16
+tap,_targetSizeAre_mean,app_layout,24,26.667,7,7.778,False,False,16
+tap,_targetSizeAre_std,app_layout,1,100.0,0,0.0,True,True,16
+tap,_targetSizeAre_median,app_layout,10,97.778,6,6.667,False,True,16
+tap,_targetSizeAre_min,app_layout,10,97.778,6,6.667,False,True,16
+tap,_targetSizeAre_max,app_layout,10,97.778,6,6.667,False,True,16
+tap,normalizedX_mean,screen_geometry,3478,0.0,90,100.0,False,False,16
+tap,normalizedX_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,normalizedX_median,screen_geometry,2084,0.0,89,98.889,False,False,16
+tap,normalizedX_min,screen_geometry,1175,0.0,75,83.333,False,False,16
+tap,normalizedX_max,screen_geometry,1148,0.0,72,80.0,False,False,16
+tap,normalizedY_mean,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,normalizedY_std,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,normalizedY_median,screen_geometry,3057,0.0,90,100.0,False,False,16
+tap,normalizedY_min,screen_geometry,2443,0.0,90,100.0,False,False,16
+tap,normalizedY_max,screen_geometry,2514,0.0,90,100.0,False,False,16
+tap,tapDrift_mean,pixel_scale,3480,0.0,90,100.0,False,False,16
+tap,tapDrift_std,pixel_scale,3480,0.0,90,100.0,False,False,16
+tap,tapDrift_median,pixel_scale,3475,0.0,90,100.0,False,False,16
+tap,tapDrift_min,pixel_scale,3454,0.0,90,100.0,False,False,16
+tap,tapDrift_max,pixel_scale,3462,0.0,90,100.0,False,False,16
+tap,Latency_iqr,behaviour,260,0.0,21,23.333,False,False,16
+tap,TapDuration_iqr,behaviour,259,0.0,21,23.333,False,False,16
+tap,TapFinalGlobalLocationX_iqr,screen_geometry,3385,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_iqr,screen_geometry,3323,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_iqr,screen_geometry,3292,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_iqr,screen_geometry,3267,0.0,90,100.0,False,False,16
+tap,TapGlobalMovementX_iqr,pixel_scale,1030,17.778,72,80.0,False,False,16
+tap,TapGlobalMovementY_iqr,pixel_scale,916,21.111,70,77.778,False,False,16
+tap,TapInitialGlobalLocationX_iqr,screen_geometry,3386,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_iqr,screen_geometry,3335,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_iqr,screen_geometry,3248,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_iqr,screen_geometry,3234,0.0,90,100.0,False,False,16
+tap,TapLocalMovementX_iqr,pixel_scale,1019,18.889,71,78.889,False,False,16
+tap,TapLocalMovementY_iqr,pixel_scale,921,21.111,68,75.556,False,False,16
+tap,TapRepeatRate/2Seconds_iqr,behaviour,89,0.0,9,10.0,False,False,16
+tap,TapSpeed_iqr,pixel_scale,5,90.0,0,0.0,False,True,16
+tap,_targetSizeAre_iqr,app_layout,1,100.0,0,0.0,True,True,16
+tap,normalizedX_iqr,screen_geometry,3281,0.0,90,100.0,False,False,16
+tap,normalizedY_iqr,screen_geometry,3445,0.0,90,100.0,False,False,16
+tap,tapDrift_iqr,pixel_scale,3480,0.0,90,100.0,False,False,16
+tap,Latency_skew,behaviour,3462,0.0,90,100.0,False,False,16
+tap,TapDuration_skew,behaviour,3463,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationX_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_skew,screen_geometry,3479,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapGlobalMovementX_skew,pixel_scale,2599,1.111,87,96.667,False,False,16
+tap,TapGlobalMovementY_skew,pixel_scale,2562,1.111,87,96.667,False,False,16
+tap,TapInitialGlobalLocationX_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,TapLocalMovementX_skew,pixel_scale,2601,1.111,87,96.667,False,False,16
+tap,TapLocalMovementY_skew,pixel_scale,2563,1.111,87,96.667,False,False,16
+tap,TapRepeatRate/2Seconds_skew,behaviour,2549,0.0,90,100.0,False,False,16
+tap,TapSpeed_skew,pixel_scale,187,73.333,23,25.556,False,False,16
+tap,_targetSizeAre_skew,app_layout,1,100.0,0,0.0,True,True,16
+tap,normalizedX_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,normalizedY_skew,screen_geometry,3480,0.0,90,100.0,False,False,16
+tap,tapDrift_skew,pixel_scale,3480,0.0,90,100.0,False,False,16
+tap,Latency_kurt,behaviour,3423,0.0,90,100.0,False,False,16
+tap,TapDuration_kurt,behaviour,3424,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationX_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapFinalGlobalLocationY_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationX_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapFinalLocalLocationY_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapGlobalMovementX_kurt,pixel_scale,2571,1.111,88,97.778,False,False,16
+tap,TapGlobalMovementY_kurt,pixel_scale,2535,1.111,86,95.556,False,False,16
+tap,TapInitialGlobalLocationX_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapInitialGlobalLocationY_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationX_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapInitialLocalLocationY_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,TapLocalMovementX_kurt,pixel_scale,2578,1.111,88,97.778,False,False,16
+tap,TapLocalMovementY_kurt,pixel_scale,2533,1.111,86,95.556,False,False,16
+tap,TapRepeatRate/2Seconds_kurt,behaviour,2515,0.0,90,100.0,False,False,16
+tap,TapSpeed_kurt,pixel_scale,157,73.333,22,24.444,False,False,16
+tap,_targetSizeAre_kurt,app_layout,71,38.889,12,13.333,False,False,16
+tap,normalizedX_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,normalizedY_kurt,screen_geometry,3430,0.0,90,100.0,False,False,16
+tap,tapDrift_kurt,pixel_scale,3430,0.0,90,100.0,False,False,16
+tap,tod_hour_norm,clock,996,0.0,82,91.111,False,False,16
+tap,tod_hour_sin,clock,946,0.0,82,91.111,False,False,16
+tap,tod_hour_cos,clock,940,0.0,79,87.778,False,False,16
+tap,tod_is_night,clock,2,48.889,0,0.0,False,False,16
+tap,tod_weekday,clock,7,0.0,0,0.0,False,False,16

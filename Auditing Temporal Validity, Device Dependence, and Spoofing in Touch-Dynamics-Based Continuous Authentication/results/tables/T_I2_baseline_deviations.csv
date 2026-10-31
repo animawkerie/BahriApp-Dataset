@@ -1,0 +1,5 @@
+deviation
+"BahriApp publishes per-event descriptors rather than raw point streams, so the 20/50/80-percentile pairwise-velocity and -acceleration descriptors of the original cannot be recomputed and are absent."
+"Original phone-orientation and pressure/area channels are not published for swipe, so those descriptors are absent."
+The original evaluates per-user binary verification on strokes; here the same descriptors are aggregated to SESSION level to keep the comparison aligned with the rest of this manuscript's protocols.
+"Classifier hyperparameters follow the original's families (kNN, RBF-SVM) but are selected on this corpus's validation partition."

@@ -1,0 +1,9 @@
+n_samples,n_constraints,pct_samples_with_any_violation,mean_violations_per_sample,modality,protocol,generator
+1440,210,100.0,29.75625,swipe,random,C1-gaussian-injection
+1440,210,0.0,0.0,swipe,random,C2-constraint-respecting
+1440,210,100.0,28.01388888888889,swipe,session,C1-gaussian-injection
+1440,210,4.444444444444445,0.12013888888888889,swipe,session,C2-constraint-respecting
+1800,140,100.0,13.292777777777777,tap,random,C1-gaussian-injection
+1800,140,0.0,0.0,tap,random,C2-constraint-respecting
+1800,140,100.0,13.579444444444444,tap,session,C1-gaussian-injection
+1800,140,0.6111111111111112,0.007222222222222222,tap,session,C2-constraint-respecting

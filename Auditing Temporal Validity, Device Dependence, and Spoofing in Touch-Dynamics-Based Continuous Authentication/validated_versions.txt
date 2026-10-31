@@ -1,0 +1,8 @@
+validated against:
+  python       3.13.17
+  numpy        2.5.3
+  pandas       3.0.5
+  scipy        1.18.1
+  sklearn      1.9.1
+  matplotlib   3.11.2
+  lightgbm     4.7.0

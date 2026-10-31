@@ -1,0 +1,10 @@
+# COSE-D-26-05892 revised experimental package
+# Pinned to the minimum versions the pipeline was validated against.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.7
+# optional: used only for the model-family sweep in E10.
+# If absent, that arm is recorded as 'failed' and the pipeline continues.
+lightgbm>=4.0

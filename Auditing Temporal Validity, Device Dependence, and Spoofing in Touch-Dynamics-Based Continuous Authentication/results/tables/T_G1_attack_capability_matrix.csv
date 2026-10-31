@@ -1,0 +1,8 @@
+attack,knowledge,access,injection_point,realism,executed
+A-zero-effort,none,the attacker's own normal interaction,none - normal sensing and feature extraction,fully realistic,True
+B-nearest-centroid,population-level statistics,the attacker's own normal interaction,none - normal sensing and feature extraction,realistic; models a lookalike adversary,True
+C1-gaussian-feature-injection,3 of the target's sessions AS EXTRACTED FEATURE VECTORS,read access to extracted features (breach of the feature store or of a logging channel); NOT obtainable by visual observation,"AFTER feature extraction, directly into the scorer",requires compromise of the pipeline interior; not a touchscreen attack,True
+C2-constraint-respecting-injection,3 of the target's sessions as feature vectors,same as C1,AFTER feature extraction,same access as C1 but generates internally consistent vectors; tests whether C1's simplicity is conservative,True
+D1-replay-training-sessions,the target's enrolment sessions,read access to the enrolment store,feature vectors re-presented to the scorer,"upper bound; these rows were fitted on, so acceptance is near-certain by construction",True
+D2-replay-heldout-genuine,genuine past sessions of the target NOT used for fitting,read access to a historical session log,feature vectors re-presented to the scorer,the operationally meaningful replay question,True
+E-physical-touchscreen-spoof,n/a,n/a,raw touch events at the digitiser,requires a robotic/injection rig and raw event access; the corpus contains only derived per-event features,False

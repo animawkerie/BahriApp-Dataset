@@ -1,0 +1,9 @@
+modality,protocol,arm,dropped_grades,n_features_as_graded,acc_as_graded_pct,train_acc_as_graded_pct,n_features_duplicate_aware,acc_duplicate_aware_pct,train_acc_duplicate_aware_pct,diff_pp,paired_diff_pp,paired_ci_lo,paired_ci_hi,wilcoxon_p,n_users
+swipe,session,A0-full,none,245,86.47450110864744,100.0,245,86.47450110864744,100.0,0.0,0.0,0.0,0.0,1.0,72
+swipe,session,A2-no-geometry,screen_geometry,197,76.71840354767184,100.0,191,77.8270509977827,100.0,1.1086474501108654,2.712141253807921,-0.33184649070065664,6.154051677489178,0.22931791337805707,72
+swipe,session,A3-no-geometry-no-layout,screen_geometry; app_layout,197,76.71840354767184,100.0,191,77.8270509977827,100.0,1.1086474501108654,2.712141253807921,-0.33184649070065664,6.154051677489178,0.22931791337805707,72
+swipe,session,A4-behaviour-only,screen_geometry; app_layout; pixel_scale; clock,88,73.39246119733924,100.0,76,46.34146341463415,100.0,-27.050997782705096,-27.08032708032708,-34.2258735670194,-20.47037588183422,8.082819380813497e-09,72
+tap,session,A0-full,none,165,63.42857142857142,100.0,165,63.42857142857142,100.0,0.0,0.0,0.0,0.0,1.0,90
+tap,session,A2-no-geometry,screen_geometry,85,51.8095238095238,100.0,85,51.8095238095238,100.0,0.0,0.0,0.0,0.0,1.0,90
+tap,session,A3-no-geometry-no-layout,screen_geometry; app_layout,77,38.857142857142854,100.0,77,38.857142857142854,100.0,0.0,0.0,0.0,0.0,1.0,90
+tap,session,A4-behaviour-only,screen_geometry; app_layout; pixel_scale; clock,24,30.28571428571429,100.0,24,30.28571428571429,100.0,0.0,0.0,0.0,0.0,1.0,90

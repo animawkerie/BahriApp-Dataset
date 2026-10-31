@@ -1,0 +1,411 @@
+modality,column,group,base_signal,statistic,is_clock,device_grade,formula,units
+swipe,SN Swipe Acceleration_mean,aggregate,SN Swipe Acceleration,mean,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Acceleration_std,aggregate,SN Swipe Acceleration,std,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Acceleration_median,aggregate,SN Swipe Acceleration,median,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Acceleration_min,aggregate,SN Swipe Acceleration,min,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Acceleration_max,aggregate,SN Swipe Acceleration,max,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Angle_mean,aggregate,SN Swipe Angle,mean,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Angle_std,aggregate,SN Swipe Angle,std,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Angle_median,aggregate,SN Swipe Angle,median,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Angle_min,aggregate,SN Swipe Angle,min,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Angle_max,aggregate,SN Swipe Angle,max,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Deceleration_mean,aggregate,SN Swipe Deceleration,mean,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Deceleration_std,aggregate,SN Swipe Deceleration,std,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Deceleration_median,aggregate,SN Swipe Deceleration,median,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Deceleration_min,aggregate,SN Swipe Deceleration,min,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Deceleration_max,aggregate,SN Swipe Deceleration,max,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Duration_mean,aggregate,SN Swipe Duration,mean,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Duration_std,aggregate,SN Swipe Duration,std,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Duration_median,aggregate,SN Swipe Duration,median,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Duration_min,aggregate,SN Swipe Duration,min,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Duration_max,aggregate,SN Swipe Duration,max,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Finger Movement Variability_mean,aggregate,SN Swipe Finger Movement Variability,mean,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Movement Variability_std,aggregate,SN Swipe Finger Movement Variability,std,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Movement Variability_median,aggregate,SN Swipe Finger Movement Variability,median,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Movement Variability_min,aggregate,SN Swipe Finger Movement Variability,min,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Movement Variability_max,aggregate,SN Swipe Finger Movement Variability,max,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Orientation_mean,aggregate,SN Swipe Finger Orientation,mean,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Finger Orientation_std,aggregate,SN Swipe Finger Orientation,std,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Finger Orientation_median,aggregate,SN Swipe Finger Orientation,median,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Finger Orientation_min,aggregate,SN Swipe Finger Orientation,min,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Finger Orientation_max,aggregate,SN Swipe Finger Orientation,max,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Jerk_mean,aggregate,SN Swipe Jerk,mean,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Jerk_std,aggregate,SN Swipe Jerk,std,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Jerk_median,aggregate,SN Swipe Jerk,median,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Jerk_min,aggregate,SN Swipe Jerk,min,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Jerk_max,aggregate,SN Swipe Jerk,max,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Length_mean,aggregate,SN Swipe Length,mean,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Length_std,aggregate,SN Swipe Length,std,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Length_median,aggregate,SN Swipe Length,median,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Length_min,aggregate,SN Swipe Length,min,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Length_max,aggregate,SN Swipe Length,max,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Path Curvature_mean,aggregate,SN Swipe Path Curvature,mean,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Curvature_std,aggregate,SN Swipe Path Curvature,std,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Curvature_median,aggregate,SN Swipe Path Curvature,median,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Curvature_min,aggregate,SN Swipe Path Curvature,min,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Curvature_max,aggregate,SN Swipe Path Curvature,max,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Length_mean,aggregate,SN Swipe Path Length,mean,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Path Length_std,aggregate,SN Swipe Path Length,std,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Path Length_median,aggregate,SN Swipe Path Length,median,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Path Length_min,aggregate,SN Swipe Path Length,min,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Path Length_max,aggregate,SN Swipe Path Length,max,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Speed_mean,aggregate,SN Swipe Speed,mean,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Speed_std,aggregate,SN Swipe Speed,std,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Speed_median,aggregate,SN Swipe Speed,median,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Speed_min,aggregate,SN Swipe Speed,min,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Speed_max,aggregate,SN Swipe Speed,max,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Straightness_mean,aggregate,SN Swipe Straightness,mean,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Straightness_std,aggregate,SN Swipe Straightness,std,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Straightness_median,aggregate,SN Swipe Straightness,median,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Straightness_min,aggregate,SN Swipe Straightness,min,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Straightness_max,aggregate,SN Swipe Straightness,max,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Time of Day Impact_mean,aggregate,SN Swipe Time of Day Impact,mean,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,SN Swipe Time of Day Impact_std,aggregate,SN Swipe Time of Day Impact,std,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,SN Swipe Time of Day Impact_median,aggregate,SN Swipe Time of Day Impact,median,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,SN Swipe Time of Day Impact_min,aggregate,SN Swipe Time of Day Impact,min,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,SN Swipe Time of Day Impact_max,aggregate,SN Swipe Time of Day Impact,max,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,Screen Proportional Swipe Area Coverage_mean,aggregate,Screen Proportional Swipe Area Coverage,mean,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,Screen Proportional Swipe Area Coverage_std,aggregate,Screen Proportional Swipe Area Coverage,std,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,Screen Proportional Swipe Area Coverage_median,aggregate,Screen Proportional Swipe Area Coverage,median,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,Screen Proportional Swipe Area Coverage_min,aggregate,Screen Proportional Swipe Area Coverage,min,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,Screen Proportional Swipe Area Coverage_max,aggregate,Screen Proportional Swipe Area Coverage,max,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,acceleration_mean,aggregate,acceleration,mean,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,acceleration_std,aggregate,acceleration,std,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,acceleration_median,aggregate,acceleration,median,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,acceleration_min,aggregate,acceleration,min,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,acceleration_max,aggregate,acceleration,max,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,angle_mean,aggregate,angle,mean,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,angle_std,aggregate,angle,std,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,angle_median,aggregate,angle,median,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,angle_min,aggregate,angle,min,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,angle_max,aggregate,angle,max,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,areaCoverage_mean,aggregate,areaCoverage,mean,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,areaCoverage_std,aggregate,areaCoverage,std,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,areaCoverage_median,aggregate,areaCoverage,median,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,areaCoverage_min,aggregate,areaCoverage,min,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,areaCoverage_max,aggregate,areaCoverage,max,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,deceleration_mean,aggregate,deceleration,mean,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,deceleration_std,aggregate,deceleration,std,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,deceleration_median,aggregate,deceleration,median,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,deceleration_min,aggregate,deceleration,min,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,deceleration_max,aggregate,deceleration,max,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,distance_mean,aggregate,distance,mean,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,distance_std,aggregate,distance,std,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,distance_median,aggregate,distance,median,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,distance_min,aggregate,distance,min,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,distance_max,aggregate,distance,max,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,duration_mean,aggregate,duration,mean,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,duration_std,aggregate,duration,std,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,duration_median,aggregate,duration,median,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,duration_min,aggregate,duration,min,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,duration_max,aggregate,duration,max,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,endX_mean,aggregate,endX,mean,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endX_std,aggregate,endX,std,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endX_median,aggregate,endX,median,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endX_min,aggregate,endX,min,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endX_max,aggregate,endX,max,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_mean,aggregate,endY,mean,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_std,aggregate,endY,std,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_median,aggregate,endY,median,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_min,aggregate,endY,min,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_max,aggregate,endY,max,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,fingerOrientation_mean,aggregate,fingerOrientation,mean,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,fingerOrientation_std,aggregate,fingerOrientation,std,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,fingerOrientation_median,aggregate,fingerOrientation,median,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,fingerOrientation_min,aggregate,fingerOrientation,min,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,fingerOrientation_max,aggregate,fingerOrientation,max,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,initialX_mean,aggregate,initialX,mean,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialX_std,aggregate,initialX,std,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialX_median,aggregate,initialX,median,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialX_min,aggregate,initialX,min,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialX_max,aggregate,initialX,max,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_mean,aggregate,initialY,mean,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_std,aggregate,initialY,std,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_median,aggregate,initialY,median,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_min,aggregate,initialY,min,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_max,aggregate,initialY,max,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,jerk_mean,aggregate,jerk,mean,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,jerk_std,aggregate,jerk,std,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,jerk_median,aggregate,jerk,median,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,jerk_min,aggregate,jerk,min,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,jerk_max,aggregate,jerk,max,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,movementVariability_mean,aggregate,movementVariability,mean,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,movementVariability_std,aggregate,movementVariability,std,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,movementVariability_median,aggregate,movementVariability,median,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,movementVariability_min,aggregate,movementVariability,min,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,movementVariability_max,aggregate,movementVariability,max,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,speed_mean,aggregate,speed,mean,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,speed_std,aggregate,speed,std,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,speed_median,aggregate,speed,median,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,speed_min,aggregate,speed,min,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,speed_max,aggregate,speed,max,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,straightness_mean,aggregate,straightness,mean,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,straightness_std,aggregate,straightness,std,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,straightness_median,aggregate,straightness,median,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,straightness_min,aggregate,straightness,min,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,straightness_max,aggregate,straightness,max,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,timeOfDayImpact_mean,aggregate,timeOfDayImpact,mean,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,timeOfDayImpact_std,aggregate,timeOfDayImpact,std,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,timeOfDayImpact_median,aggregate,timeOfDayImpact,median,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,timeOfDayImpact_min,aggregate,timeOfDayImpact,min,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,timeOfDayImpact_max,aggregate,timeOfDayImpact,max,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,SN Swipe Acceleration_iqr,aggregate,SN Swipe Acceleration,iqr,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Angle_iqr,aggregate,SN Swipe Angle,iqr,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Deceleration_iqr,aggregate,SN Swipe Deceleration,iqr,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Duration_iqr,aggregate,SN Swipe Duration,iqr,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Finger Movement Variability_iqr,aggregate,SN Swipe Finger Movement Variability,iqr,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Orientation_iqr,aggregate,SN Swipe Finger Orientation,iqr,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Jerk_iqr,aggregate,SN Swipe Jerk,iqr,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Length_iqr,aggregate,SN Swipe Length,iqr,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Path Curvature_iqr,aggregate,SN Swipe Path Curvature,iqr,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Length_iqr,aggregate,SN Swipe Path Length,iqr,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Speed_iqr,aggregate,SN Swipe Speed,iqr,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Straightness_iqr,aggregate,SN Swipe Straightness,iqr,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Time of Day Impact_iqr,aggregate,SN Swipe Time of Day Impact,iqr,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,Screen Proportional Swipe Area Coverage_iqr,aggregate,Screen Proportional Swipe Area Coverage,iqr,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,acceleration_iqr,aggregate,acceleration,iqr,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,angle_iqr,aggregate,angle,iqr,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,areaCoverage_iqr,aggregate,areaCoverage,iqr,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,deceleration_iqr,aggregate,deceleration,iqr,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,distance_iqr,aggregate,distance,iqr,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,duration_iqr,aggregate,duration,iqr,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,endX_iqr,aggregate,endX,iqr,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_iqr,aggregate,endY,iqr,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,fingerOrientation_iqr,aggregate,fingerOrientation,iqr,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,initialX_iqr,aggregate,initialX,iqr,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_iqr,aggregate,initialY,iqr,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,jerk_iqr,aggregate,jerk,iqr,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,movementVariability_iqr,aggregate,movementVariability,iqr,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,speed_iqr,aggregate,speed,iqr,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,straightness_iqr,aggregate,straightness,iqr,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,timeOfDayImpact_iqr,aggregate,timeOfDayImpact,iqr,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,SN Swipe Acceleration_skew,aggregate,SN Swipe Acceleration,skew,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Angle_skew,aggregate,SN Swipe Angle,skew,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Deceleration_skew,aggregate,SN Swipe Deceleration,skew,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Duration_skew,aggregate,SN Swipe Duration,skew,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Finger Movement Variability_skew,aggregate,SN Swipe Finger Movement Variability,skew,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Orientation_skew,aggregate,SN Swipe Finger Orientation,skew,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Jerk_skew,aggregate,SN Swipe Jerk,skew,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Length_skew,aggregate,SN Swipe Length,skew,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Path Curvature_skew,aggregate,SN Swipe Path Curvature,skew,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Length_skew,aggregate,SN Swipe Path Length,skew,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Speed_skew,aggregate,SN Swipe Speed,skew,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Straightness_skew,aggregate,SN Swipe Straightness,skew,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Time of Day Impact_skew,aggregate,SN Swipe Time of Day Impact,skew,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,Screen Proportional Swipe Area Coverage_skew,aggregate,Screen Proportional Swipe Area Coverage,skew,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,acceleration_skew,aggregate,acceleration,skew,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,angle_skew,aggregate,angle,skew,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,areaCoverage_skew,aggregate,areaCoverage,skew,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,deceleration_skew,aggregate,deceleration,skew,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,distance_skew,aggregate,distance,skew,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,duration_skew,aggregate,duration,skew,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,endX_skew,aggregate,endX,skew,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_skew,aggregate,endY,skew,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,fingerOrientation_skew,aggregate,fingerOrientation,skew,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,initialX_skew,aggregate,initialX,skew,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_skew,aggregate,initialY,skew,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,jerk_skew,aggregate,jerk,skew,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,movementVariability_skew,aggregate,movementVariability,skew,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,speed_skew,aggregate,speed,skew,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,straightness_skew,aggregate,straightness,skew,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,timeOfDayImpact_skew,aggregate,timeOfDayImpact,skew,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,SN Swipe Acceleration_kurt,aggregate,SN Swipe Acceleration,kurt,False,pixel_scale,"platform-normalised mean acceleration over the gesture; same quantity as `acceleration`, rescaled by the platform",px or px-derived
+swipe,SN Swipe Angle_kurt,aggregate,SN Swipe Angle,kurt,False,behaviour,platform-normalised dominant-direction angle,deg
+swipe,SN Swipe Deceleration_kurt,aggregate,SN Swipe Deceleration,kurt,False,pixel_scale,platform-normalised negative-going acceleration,px or px-derived
+swipe,SN Swipe Duration_kurt,aggregate,SN Swipe Duration,kurt,False,behaviour,platform-normalised gesture duration,dimensionless
+swipe,SN Swipe Finger Movement Variability_kurt,aggregate,SN Swipe Finger Movement Variability,kurt,False,pixel_scale,platform-normalised sd of the speed profile,px or px-derived
+swipe,SN Swipe Finger Orientation_kurt,aggregate,SN Swipe Finger Orientation,kurt,False,behaviour,platform-normalised reported finger orientation,deg
+swipe,SN Swipe Jerk_kurt,aggregate,SN Swipe Jerk,kurt,False,pixel_scale,platform-normalised d(acceleration)/dt,px or px-derived
+swipe,SN Swipe Length_kurt,aggregate,SN Swipe Length,kurt,False,pixel_scale,platform-normalised end-to-end gesture length,px or px-derived
+swipe,SN Swipe Path Curvature_kurt,aggregate,SN Swipe Path Curvature,kurt,False,behaviour,"integrated absolute heading change / path length, rad per px",dimensionless
+swipe,SN Swipe Path Length_kurt,aggregate,SN Swipe Path Length,kurt,False,pixel_scale,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px",px or px-derived
+swipe,SN Swipe Speed_kurt,aggregate,SN Swipe Speed,kurt,False,pixel_scale,platform-normalised path length / duration,px or px-derived
+swipe,SN Swipe Straightness_kurt,aggregate,SN Swipe Straightness,kurt,False,behaviour,platform-normalised Euclidean / path-length ratio,dimensionless
+swipe,SN Swipe Time of Day Impact_kurt,aggregate,SN Swipe Time of Day Impact,kurt,False,behaviour,"platform-supplied collection-time covariate; clock information, not a touch measurement",dimensionless
+swipe,Screen Proportional Swipe Area Coverage_kurt,aggregate,Screen Proportional Swipe Area Coverage,kurt,False,screen_geometry,gesture bbox area divided by total screen area (dimensionless),px or px-derived
+swipe,acceleration_kurt,aggregate,acceleration,kurt,False,pixel_scale,"d(speed)/dt, px per second squared",px or px-derived
+swipe,angle_kurt,aggregate,angle,kurt,False,behaviour,"atan2(dy, dx) of the dominant direction, degrees",deg
+swipe,areaCoverage_kurt,aggregate,areaCoverage,kurt,False,screen_geometry,bounding-box area of the gesture / screen area,px or px-derived
+swipe,deceleration_kurt,aggregate,deceleration,kurt,False,pixel_scale,"negative-going d(speed)/dt, px per second squared",px or px-derived
+swipe,distance_kurt,aggregate,distance,kurt,False,pixel_scale,Euclidean |p_end - p_start| in device pixels,px or px-derived
+swipe,duration_kurt,aggregate,duration,kurt,False,behaviour,"t_end - t_start of the gesture, seconds",s
+swipe,endX_kurt,aggregate,endX,kurt,False,screen_geometry,"x-coordinate of the final contact point, device pixels",px or px-derived
+swipe,endY_kurt,aggregate,endY,kurt,False,screen_geometry,"y-coordinate of the final contact point, device pixels",px or px-derived
+swipe,fingerOrientation_kurt,aggregate,fingerOrientation,kurt,False,behaviour,"reported finger orientation at contact, degrees",deg
+swipe,initialX_kurt,aggregate,initialX,kurt,False,screen_geometry,"x-coordinate of the first contact point, device pixels",px or px-derived
+swipe,initialY_kurt,aggregate,initialY,kurt,False,screen_geometry,"y-coordinate of the first contact point, device pixels",px or px-derived
+swipe,jerk_kurt,aggregate,jerk,kurt,False,pixel_scale,"d(acceleration)/dt, px per second cubed",px or px-derived
+swipe,movementVariability_kurt,aggregate,movementVariability,kurt,False,pixel_scale,"standard deviation of the instantaneous speed profile, px/s",px or px-derived
+swipe,speed_kurt,aggregate,speed,kurt,False,pixel_scale,"path length / duration, px per second",px or px-derived
+swipe,straightness_kurt,aggregate,straightness,kurt,False,behaviour,"Euclidean distance / path length, dimensionless in [0,1]",dimensionless
+swipe,timeOfDayImpact_kurt,aggregate,timeOfDayImpact,kurt,False,behaviour,collection-time covariate supplied by the platform,dimensionless
+swipe,tod_hour_norm,clock,tod_hour_norm,,True,clock,clock feature derived from session start time,dimensionless
+swipe,tod_hour_sin,clock,tod_hour_sin,,True,clock,clock feature derived from session start time,dimensionless
+swipe,tod_hour_cos,clock,tod_hour_cos,,True,clock,clock feature derived from session start time,dimensionless
+swipe,tod_is_night,clock,tod_is_night,,True,clock,clock feature derived from session start time,dimensionless
+swipe,tod_weekday,clock,tod_weekday,,True,clock,clock feature derived from session start time,dimensionless
+tap,Latency_mean,aggregate,Latency,mean,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,Latency_std,aggregate,Latency,std,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,Latency_median,aggregate,Latency,median,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,Latency_min,aggregate,Latency,min,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,Latency_max,aggregate,Latency,max,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,TapDuration_mean,aggregate,TapDuration,mean,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapDuration_std,aggregate,TapDuration,std,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapDuration_median,aggregate,TapDuration,median,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapDuration_min,aggregate,TapDuration,min,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapDuration_max,aggregate,TapDuration,max,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapFinalGlobalLocationX_mean,aggregate,TapFinalGlobalLocationX,mean,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationX_std,aggregate,TapFinalGlobalLocationX,std,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationX_median,aggregate,TapFinalGlobalLocationX,median,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationX_min,aggregate,TapFinalGlobalLocationX,min,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationX_max,aggregate,TapFinalGlobalLocationX,max,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_mean,aggregate,TapFinalGlobalLocationY,mean,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_std,aggregate,TapFinalGlobalLocationY,std,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_median,aggregate,TapFinalGlobalLocationY,median,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_min,aggregate,TapFinalGlobalLocationY,min,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_max,aggregate,TapFinalGlobalLocationY,max,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalLocalLocationX_mean,aggregate,TapFinalLocalLocationX,mean,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationX_std,aggregate,TapFinalLocalLocationX,std,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationX_median,aggregate,TapFinalLocalLocationX,median,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationX_min,aggregate,TapFinalLocalLocationX,min,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationX_max,aggregate,TapFinalLocalLocationX,max,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_mean,aggregate,TapFinalLocalLocationY,mean,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_std,aggregate,TapFinalLocalLocationY,std,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_median,aggregate,TapFinalLocalLocationY,median,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_min,aggregate,TapFinalLocalLocationY,min,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_max,aggregate,TapFinalLocalLocationY,max,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapGlobalMovementX_mean,aggregate,TapGlobalMovementX,mean,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementX_std,aggregate,TapGlobalMovementX,std,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementX_median,aggregate,TapGlobalMovementX,median,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementX_min,aggregate,TapGlobalMovementX,min,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementX_max,aggregate,TapGlobalMovementX,max,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_mean,aggregate,TapGlobalMovementY,mean,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_std,aggregate,TapGlobalMovementY,std,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_median,aggregate,TapGlobalMovementY,median,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_min,aggregate,TapGlobalMovementY,min,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_max,aggregate,TapGlobalMovementY,max,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_mean,aggregate,TapInitialGlobalLocationX,mean,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_std,aggregate,TapInitialGlobalLocationX,std,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_median,aggregate,TapInitialGlobalLocationX,median,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_min,aggregate,TapInitialGlobalLocationX,min,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_max,aggregate,TapInitialGlobalLocationX,max,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_mean,aggregate,TapInitialGlobalLocationY,mean,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_std,aggregate,TapInitialGlobalLocationY,std,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_median,aggregate,TapInitialGlobalLocationY,median,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_min,aggregate,TapInitialGlobalLocationY,min,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_max,aggregate,TapInitialGlobalLocationY,max,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialLocalLocationX_mean,aggregate,TapInitialLocalLocationX,mean,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationX_std,aggregate,TapInitialLocalLocationX,std,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationX_median,aggregate,TapInitialLocalLocationX,median,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationX_min,aggregate,TapInitialLocalLocationX,min,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationX_max,aggregate,TapInitialLocalLocationX,max,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_mean,aggregate,TapInitialLocalLocationY,mean,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_std,aggregate,TapInitialLocalLocationY,std,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_median,aggregate,TapInitialLocalLocationY,median,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_min,aggregate,TapInitialLocalLocationY,min,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_max,aggregate,TapInitialLocalLocationY,max,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_mean,aggregate,TapLocalMovementX,mean,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_std,aggregate,TapLocalMovementX,std,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_median,aggregate,TapLocalMovementX,median,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_min,aggregate,TapLocalMovementX,min,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_max,aggregate,TapLocalMovementX,max,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_mean,aggregate,TapLocalMovementY,mean,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_std,aggregate,TapLocalMovementY,std,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_median,aggregate,TapLocalMovementY,median,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_min,aggregate,TapLocalMovementY,min,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_max,aggregate,TapLocalMovementY,max,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapRepeatRate/2Seconds_mean,aggregate,TapRepeatRate/2Seconds,mean,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapRepeatRate/2Seconds_std,aggregate,TapRepeatRate/2Seconds,std,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapRepeatRate/2Seconds_median,aggregate,TapRepeatRate/2Seconds,median,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapRepeatRate/2Seconds_min,aggregate,TapRepeatRate/2Seconds,min,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapRepeatRate/2Seconds_max,aggregate,TapRepeatRate/2Seconds,max,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapSpeed_mean,aggregate,TapSpeed,mean,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,TapSpeed_std,aggregate,TapSpeed,std,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,TapSpeed_median,aggregate,TapSpeed,median,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,TapSpeed_min,aggregate,TapSpeed,min,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,TapSpeed_max,aggregate,TapSpeed,max,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,_targetSizeAre_mean,aggregate,_targetSizeAre,mean,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,_targetSizeAre_std,aggregate,_targetSizeAre,std,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,_targetSizeAre_median,aggregate,_targetSizeAre,median,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,_targetSizeAre_min,aggregate,_targetSizeAre,min,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,_targetSizeAre_max,aggregate,_targetSizeAre,max,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,normalizedX_mean,aggregate,normalizedX,mean,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedX_std,aggregate,normalizedX,std,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedX_median,aggregate,normalizedX,median,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedX_min,aggregate,normalizedX,min,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedX_max,aggregate,normalizedX,max,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedY_mean,aggregate,normalizedY,mean,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,normalizedY_std,aggregate,normalizedY,std,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,normalizedY_median,aggregate,normalizedY,median,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,normalizedY_min,aggregate,normalizedY,min,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,normalizedY_max,aggregate,normalizedY,max,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,tapDrift_mean,aggregate,tapDrift,mean,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,tapDrift_std,aggregate,tapDrift,std,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,tapDrift_median,aggregate,tapDrift,median,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,tapDrift_min,aggregate,tapDrift,min,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,tapDrift_max,aggregate,tapDrift,max,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,Latency_iqr,aggregate,Latency,iqr,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,TapDuration_iqr,aggregate,TapDuration,iqr,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapFinalGlobalLocationX_iqr,aggregate,TapFinalGlobalLocationX,iqr,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_iqr,aggregate,TapFinalGlobalLocationY,iqr,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalLocalLocationX_iqr,aggregate,TapFinalLocalLocationX,iqr,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_iqr,aggregate,TapFinalLocalLocationY,iqr,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapGlobalMovementX_iqr,aggregate,TapGlobalMovementX,iqr,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_iqr,aggregate,TapGlobalMovementY,iqr,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_iqr,aggregate,TapInitialGlobalLocationX,iqr,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_iqr,aggregate,TapInitialGlobalLocationY,iqr,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialLocalLocationX_iqr,aggregate,TapInitialLocalLocationX,iqr,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_iqr,aggregate,TapInitialLocalLocationY,iqr,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_iqr,aggregate,TapLocalMovementX,iqr,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_iqr,aggregate,TapLocalMovementY,iqr,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapRepeatRate/2Seconds_iqr,aggregate,TapRepeatRate/2Seconds,iqr,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapSpeed_iqr,aggregate,TapSpeed,iqr,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,_targetSizeAre_iqr,aggregate,_targetSizeAre,iqr,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,normalizedX_iqr,aggregate,normalizedX,iqr,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedY_iqr,aggregate,normalizedY,iqr,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,tapDrift_iqr,aggregate,tapDrift,iqr,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,Latency_skew,aggregate,Latency,skew,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,TapDuration_skew,aggregate,TapDuration,skew,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapFinalGlobalLocationX_skew,aggregate,TapFinalGlobalLocationX,skew,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_skew,aggregate,TapFinalGlobalLocationY,skew,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalLocalLocationX_skew,aggregate,TapFinalLocalLocationX,skew,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_skew,aggregate,TapFinalLocalLocationY,skew,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapGlobalMovementX_skew,aggregate,TapGlobalMovementX,skew,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_skew,aggregate,TapGlobalMovementY,skew,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_skew,aggregate,TapInitialGlobalLocationX,skew,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_skew,aggregate,TapInitialGlobalLocationY,skew,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialLocalLocationX_skew,aggregate,TapInitialLocalLocationX,skew,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_skew,aggregate,TapInitialLocalLocationY,skew,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_skew,aggregate,TapLocalMovementX,skew,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_skew,aggregate,TapLocalMovementY,skew,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapRepeatRate/2Seconds_skew,aggregate,TapRepeatRate/2Seconds,skew,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapSpeed_skew,aggregate,TapSpeed,skew,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,_targetSizeAre_skew,aggregate,_targetSizeAre,skew,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,normalizedX_skew,aggregate,normalizedX,skew,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedY_skew,aggregate,normalizedY,skew,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,tapDrift_skew,aggregate,tapDrift,skew,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,Latency_kurt,aggregate,Latency,kurt,False,behaviour,"interval from stimulus onset to first contact, ms",ms
+tap,TapDuration_kurt,aggregate,TapDuration,kurt,False,behaviour,"contact release time minus contact press time, ms",ms
+tap,TapFinalGlobalLocationX_kurt,aggregate,TapFinalGlobalLocationX,kurt,False,screen_geometry,"x of the release point, global screen frame, px",px or px-derived
+tap,TapFinalGlobalLocationY_kurt,aggregate,TapFinalGlobalLocationY,kurt,False,screen_geometry,"y of the release point, global screen frame, px",px or px-derived
+tap,TapFinalLocalLocationX_kurt,aggregate,TapFinalLocalLocationX,kurt,False,screen_geometry,"x of the release point, target-local frame, px",px or px-derived
+tap,TapFinalLocalLocationY_kurt,aggregate,TapFinalLocalLocationY,kurt,False,screen_geometry,"y of the release point, target-local frame, px",px or px-derived
+tap,TapGlobalMovementX_kurt,aggregate,TapGlobalMovementX,kurt,False,pixel_scale,"x displacement during contact, global frame, px",px or px-derived
+tap,TapGlobalMovementY_kurt,aggregate,TapGlobalMovementY,kurt,False,pixel_scale,"y displacement during contact, global frame, px",px or px-derived
+tap,TapInitialGlobalLocationX_kurt,aggregate,TapInitialGlobalLocationX,kurt,False,screen_geometry,"x of the press point, global screen frame, px",px or px-derived
+tap,TapInitialGlobalLocationY_kurt,aggregate,TapInitialGlobalLocationY,kurt,False,screen_geometry,"y of the press point, global screen frame, px",px or px-derived
+tap,TapInitialLocalLocationX_kurt,aggregate,TapInitialLocalLocationX,kurt,False,screen_geometry,"x of the press point, target-local frame, px",px or px-derived
+tap,TapInitialLocalLocationY_kurt,aggregate,TapInitialLocalLocationY,kurt,False,screen_geometry,"y of the press point, target-local frame, px",px or px-derived
+tap,TapLocalMovementX_kurt,aggregate,TapLocalMovementX,kurt,False,pixel_scale,"x displacement during contact, target-local frame, px",px or px-derived
+tap,TapLocalMovementY_kurt,aggregate,TapLocalMovementY,kurt,False,pixel_scale,"y displacement during contact, target-local frame, px",px or px-derived
+tap,TapRepeatRate/2Seconds_kurt,aggregate,TapRepeatRate/2Seconds,kurt,False,behaviour,count of taps within a trailing 2-second window,dimensionless
+tap,TapSpeed_kurt,aggregate,TapSpeed,kurt,False,pixel_scale,"tap displacement / contact duration, px per ms",px or px-derived
+tap,_targetSizeAre_kurt,aggregate,_targetSizeAre,kurt,False,app_layout,"on-screen area of the tap target, px^2 (set by app layout)",px^2
+tap,normalizedX_kurt,aggregate,normalizedX,kurt,False,screen_geometry,"TapFinalGlobalLocationX / screen width, dimensionless",px or px-derived
+tap,normalizedY_kurt,aggregate,normalizedY,kurt,False,screen_geometry,"TapFinalGlobalLocationY / screen height, dimensionless",px or px-derived
+tap,tapDrift_kurt,aggregate,tapDrift,kurt,False,pixel_scale,"|p_release - p_press| within one contact, px",px or px-derived
+tap,tod_hour_norm,clock,tod_hour_norm,,True,clock,clock feature derived from session start time,dimensionless
+tap,tod_hour_sin,clock,tod_hour_sin,,True,clock,clock feature derived from session start time,dimensionless
+tap,tod_hour_cos,clock,tod_hour_cos,,True,clock,clock feature derived from session start time,dimensionless
+tap,tod_is_night,clock,tod_is_night,,True,clock,clock feature derived from session start time,dimensionless
+tap,tod_weekday,clock,tod_weekday,,True,clock,clock feature derived from session start time,dimensionless

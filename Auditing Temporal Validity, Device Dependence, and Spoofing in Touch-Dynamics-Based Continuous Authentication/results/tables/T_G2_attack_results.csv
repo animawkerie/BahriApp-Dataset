@@ -1,0 +1,25 @@
+modality,protocol,attack,n_targets,n_attempts,far_per_user_mean_pct,far_ci_lo,far_ci_hi,tau_global,note
+swipe,random,A-zero-effort,72,32021,0.4706378955776731,0.19649379781050885,0.8123237482410645,0.08333333333333333,impostors behaving normally
+swipe,random,B-nearest-centroid,72,493,4.421296296296296,0.8101851851851851,8.703703703703702,0.08333333333333333,closest enrolled lookalike
+swipe,random,C1-gaussian-injection,72,1440,84.65277777777777,77.42881944444444,91.60069444444444,0.08333333333333333,feature-space injection after extraction
+swipe,random,C2-constraint-respecting,72,1440,12.5,6.942708333333335,18.541666666666668,0.08333333333333333,feature-space injection after extraction
+swipe,random,D1-replay-TRAINING,72,2109,100.0,100.0,100.0,0.08333333333333333,rows the model was fitted on - near-certain by construction
+swipe,random,D2-replay-HELD-OUT-genuine,72,451,99.6604938271605,99.22839506172839,100.0,0.08333333333333333,genuine sessions excluded from model fitting
+swipe,session,A-zero-effort,72,32021,0.4350741819276712,0.19726468830407967,0.8018337867089901,0.09333333333333334,impostors behaving normally
+swipe,session,B-nearest-centroid,72,476,4.351851851851851,0.4629629629629629,9.907407407407407,0.09333333333333334,closest enrolled lookalike
+swipe,session,C1-gaussian-injection,72,1440,86.875,79.16493055555556,93.40451388888889,0.09333333333333334,feature-space injection after extraction
+swipe,session,C2-constraint-respecting,72,1440,17.77777777777778,11.180555555555555,25.07291666666666,0.09333333333333334,feature-space injection after extraction
+swipe,session,D1-replay-TRAINING,72,2109,100.0,100.0,100.0,0.09333333333333334,rows the model was fitted on - near-certain by construction
+swipe,session,D2-replay-HELD-OUT-genuine,72,451,99.72222222222223,99.35185185185186,100.0,0.09333333333333334,genuine sessions excluded from model fitting
+tap,random,A-zero-effort,90,46725,1.9650447228471222,1.3127430411812235,2.7095689839982207,0.04666666666666667,impostors behaving normally
+tap,random,B-nearest-centroid,90,620,6.978835978835979,4.078869047619047,10.484424603174599,0.04666666666666667,closest enrolled lookalike
+tap,random,C1-gaussian-injection,90,1800,91.22222222222223,86.10972222222223,95.55555555555556,0.04666666666666667,feature-space injection after extraction
+tap,random,C2-constraint-respecting,90,1800,38.94444444444444,32.665277777777774,45.612500000000004,0.04666666666666667,feature-space injection after extraction
+tap,random,D1-replay-TRAINING,90,2430,100.0,100.0,100.0,0.04666666666666667,rows the model was fitted on - near-certain by construction
+tap,random,D2-replay-HELD-OUT-genuine,90,525,98.36728395061728,96.80524691358025,99.44444444444444,0.04666666666666667,genuine sessions excluded from model fitting
+tap,session,A-zero-effort,90,46725,2.5414443404784253,1.665424366685778,3.5518895792206338,0.04666666666666667,impostors behaving normally
+tap,session,B-nearest-centroid,90,551,13.005291005291005,7.842261904761904,18.409722222222218,0.04666666666666667,closest enrolled lookalike
+tap,session,C1-gaussian-injection,90,1800,91.0,85.66527777777779,95.61111111111111,0.04666666666666667,feature-space injection after extraction
+tap,session,C2-constraint-respecting,90,1800,43.5,36.44166666666667,50.94583333333333,0.04666666666666667,feature-space injection after extraction
+tap,session,D1-replay-TRAINING,90,2430,100.0,100.0,100.0,0.04666666666666667,rows the model was fitted on - near-certain by construction
+tap,session,D2-replay-HELD-OUT-genuine,90,525,98.47619047619048,97.03690476190475,99.51931216931219,0.04666666666666667,genuine sessions excluded from model fitting

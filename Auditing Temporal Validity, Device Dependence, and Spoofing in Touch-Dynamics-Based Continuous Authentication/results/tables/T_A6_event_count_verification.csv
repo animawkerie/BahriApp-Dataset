@@ -1,0 +1,3 @@
+modality,sessions,events,mean_per_session,median_per_session,min_per_session,max_per_session
+tap,3480,102495,29.45258620689655,23.0,3,261
+swipe,3011,44835,14.890401859847227,15.0,6,82

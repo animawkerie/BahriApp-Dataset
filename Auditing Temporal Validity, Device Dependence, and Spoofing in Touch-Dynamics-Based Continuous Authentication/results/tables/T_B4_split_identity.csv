@@ -1,0 +1,7 @@
+modality,partition,n_day,n_session_matched,n_intersection,jaccard,identical
+swipe,train,1688,1688,1688,1.0,True
+swipe,val,716,716,716,1.0,True
+swipe,test,424,424,424,1.0,True
+tap,train,2166,2166,2166,1.0,True
+tap,val,482,482,482,1.0,True
+tap,test,408,408,408,1.0,True

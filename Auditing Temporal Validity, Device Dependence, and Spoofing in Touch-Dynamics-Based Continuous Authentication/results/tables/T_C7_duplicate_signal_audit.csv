@@ -1,0 +1,57 @@
+modality,level,group_size,members,grades,grades_disagree,base_signals
+swipe,raw released event column,2,SN Swipe Acceleration; SN Swipe Deceleration,,,
+swipe,raw released event column,2,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation,,,
+swipe,raw released event column,2,SN Swipe Length; SN Swipe Path Length,,,
+swipe,raw released event column,2,SN Swipe Path Curvature; SN Swipe Straightness,,,
+swipe,raw released event column,2,acceleration; deceleration,,,
+swipe,raw released event column,2,angle; fingerOrientation,,,
+swipe,aggregated feature,2,SN Swipe Acceleration_mean; SN Swipe Deceleration_mean,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Acceleration_std; SN Swipe Deceleration_std,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Acceleration_median; SN Swipe Deceleration_median,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Acceleration_min; SN Swipe Deceleration_min,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Acceleration_max; SN Swipe Deceleration_max,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Finger Movement Variability_mean; SN Swipe Finger Orientation_mean,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,2,SN Swipe Finger Movement Variability_std; SN Swipe Finger Orientation_std,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,4,SN Swipe Finger Movement Variability_median; SN Swipe Finger Movement Variability_max; SN Swipe Finger Orientation_median; SN Swipe Finger Orientation_max,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,2,SN Swipe Finger Movement Variability_min; SN Swipe Finger Orientation_min,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,2,SN Swipe Length_mean; SN Swipe Path Length_mean,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Length_std; SN Swipe Path Length_std,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Length_median; SN Swipe Path Length_median,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Length_min; SN Swipe Path Length_min,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Length_max; SN Swipe Path Length_max,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Path Curvature_mean; SN Swipe Straightness_mean,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,SN Swipe Path Curvature_std; SN Swipe Straightness_std,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,SN Swipe Path Curvature_median; SN Swipe Straightness_median,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,SN Swipe Path Curvature_min; SN Swipe Straightness_min,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,SN Swipe Path Curvature_max; SN Swipe Straightness_max,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,4,SN Swipe Time of Day Impact_mean; SN Swipe Time of Day Impact_median; SN Swipe Time of Day Impact_min; SN Swipe Time of Day Impact_max,behaviour,False,SN Swipe Time of Day Impact
+swipe,aggregated feature,7,SN Swipe Time of Day Impact_std; SN Swipe Finger Movement Variability_iqr; SN Swipe Finger Orientation_iqr; SN Swipe Time of Day Impact_iqr; Screen Proportional Swipe Area Coverage_iqr; SN Swipe Time of Day Impact_skew; SN Swipe Time of Day Impact_kurt,behaviour; pixel_scale; screen_geometry,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation; SN Swipe Time of Day Impact; Screen Proportional Swipe Area Coverage
+swipe,aggregated feature,2,Screen Proportional Swipe Area Coverage_median; Screen Proportional Swipe Area Coverage_min,screen_geometry,False,Screen Proportional Swipe Area Coverage
+swipe,aggregated feature,2,acceleration_mean; deceleration_mean,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,acceleration_std; deceleration_std,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,acceleration_median; deceleration_median,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,acceleration_min; deceleration_min,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,acceleration_max; deceleration_max,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,angle_mean; fingerOrientation_mean,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,angle_std; fingerOrientation_std,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,angle_median; fingerOrientation_median,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,angle_min; fingerOrientation_min,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,angle_max; fingerOrientation_max,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,SN Swipe Acceleration_iqr; SN Swipe Deceleration_iqr,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Length_iqr; SN Swipe Path Length_iqr,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Path Curvature_iqr; SN Swipe Straightness_iqr,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,acceleration_iqr; deceleration_iqr,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,angle_iqr; fingerOrientation_iqr,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,SN Swipe Acceleration_skew; SN Swipe Deceleration_skew,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Finger Movement Variability_skew; SN Swipe Finger Orientation_skew,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,2,SN Swipe Length_skew; SN Swipe Path Length_skew,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Path Curvature_skew; SN Swipe Straightness_skew,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,acceleration_skew; deceleration_skew,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,angle_skew; fingerOrientation_skew,behaviour,False,angle; fingerOrientation
+swipe,aggregated feature,2,SN Swipe Acceleration_kurt; SN Swipe Deceleration_kurt,pixel_scale,False,SN Swipe Acceleration; SN Swipe Deceleration
+swipe,aggregated feature,2,SN Swipe Finger Movement Variability_kurt; SN Swipe Finger Orientation_kurt,behaviour; pixel_scale,True,SN Swipe Finger Movement Variability; SN Swipe Finger Orientation
+swipe,aggregated feature,2,SN Swipe Length_kurt; SN Swipe Path Length_kurt,pixel_scale,False,SN Swipe Length; SN Swipe Path Length
+swipe,aggregated feature,2,SN Swipe Path Curvature_kurt; SN Swipe Straightness_kurt,behaviour,False,SN Swipe Path Curvature; SN Swipe Straightness
+swipe,aggregated feature,2,acceleration_kurt; deceleration_kurt,pixel_scale,False,acceleration; deceleration
+swipe,aggregated feature,2,angle_kurt; fingerOrientation_kurt,behaviour,False,angle; fingerOrientation
+tap,aggregated feature,3,_targetSizeAre_std; _targetSizeAre_iqr; _targetSizeAre_skew,app_layout,False,_targetSizeAre

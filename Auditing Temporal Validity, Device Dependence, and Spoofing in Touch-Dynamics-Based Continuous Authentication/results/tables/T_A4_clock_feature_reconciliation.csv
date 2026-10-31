@@ -1,0 +1,3 @@
+modality,explicit_clock_features,platform_tod_covariate_columns,total_if_both_removed,explicit_names,tod_base_signals
+swipe,5,16,21,tod_hour_cos; tod_hour_norm; tod_hour_sin; tod_is_night; tod_weekday,SN Swipe Time of Day Impact; timeOfDayImpact
+tap,5,0,5,tod_hour_cos; tod_hour_norm; tod_hour_sin; tod_is_night; tod_weekday,

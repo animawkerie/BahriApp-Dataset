@@ -1,0 +1,411 @@
+modality,column,device_grade,base_signal,median_unique_per_user,pct_users_constant,between_user_var_share,formula
+swipe,SN Swipe Acceleration_mean,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.020642933778839603,see base signal
+swipe,SN Swipe Acceleration_std,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.01801068913574663,see base signal
+swipe,SN Swipe Acceleration_median,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.40460201893683273,see base signal
+swipe,SN Swipe Acceleration_min,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.3565873582304007,see base signal
+swipe,SN Swipe Acceleration_max,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.017117478566456765,see base signal
+swipe,SN Swipe Angle_mean,behaviour,SN Swipe Angle,27.5,0.0,0.27448095657732635,see base signal
+swipe,SN Swipe Angle_std,behaviour,SN Swipe Angle,27.5,0.0,0.3777748182544097,see base signal
+swipe,SN Swipe Angle_median,behaviour,SN Swipe Angle,27.5,0.0,0.1948624927261366,see base signal
+swipe,SN Swipe Angle_min,behaviour,SN Swipe Angle,27.5,0.0,0.25648724863682953,see base signal
+swipe,SN Swipe Angle_max,behaviour,SN Swipe Angle,27.5,0.0,0.3042616558139156,see base signal
+swipe,SN Swipe Deceleration_mean,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.020642933778839603,see base signal
+swipe,SN Swipe Deceleration_std,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.01801068913574663,see base signal
+swipe,SN Swipe Deceleration_median,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.40460201893683273,see base signal
+swipe,SN Swipe Deceleration_min,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.3565873582304007,see base signal
+swipe,SN Swipe Deceleration_max,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.017117478566456765,see base signal
+swipe,SN Swipe Duration_mean,behaviour,SN Swipe Duration,27.5,0.0,0.606076662113599,see base signal
+swipe,SN Swipe Duration_std,behaviour,SN Swipe Duration,27.5,0.0,0.39918930712441747,see base signal
+swipe,SN Swipe Duration_median,behaviour,SN Swipe Duration,19.5,0.0,0.7991720095055174,see base signal
+swipe,SN Swipe Duration_min,behaviour,SN Swipe Duration,16.0,0.0,0.49695566934615404,see base signal
+swipe,SN Swipe Duration_max,behaviour,SN Swipe Duration,22.5,0.0,0.3969997561528433,see base signal
+swipe,SN Swipe Finger Movement Variability_mean,pixel_scale,SN Swipe Finger Movement Variability,1.0,76.38888888888889,0.9972951491427985,see base signal
+swipe,SN Swipe Finger Movement Variability_std,pixel_scale,SN Swipe Finger Movement Variability,1.0,98.61111111111111,0.006070466605377336,see base signal
+swipe,SN Swipe Finger Movement Variability_median,pixel_scale,SN Swipe Finger Movement Variability,1.0,95.83333333333334,0.9973120341529702,see base signal
+swipe,SN Swipe Finger Movement Variability_min,pixel_scale,SN Swipe Finger Movement Variability,1.0,94.44444444444444,0.997217657225992,see base signal
+swipe,SN Swipe Finger Movement Variability_max,pixel_scale,SN Swipe Finger Movement Variability,1.0,95.83333333333334,0.9973120341529702,see base signal
+swipe,SN Swipe Finger Orientation_mean,behaviour,SN Swipe Finger Orientation,1.0,76.38888888888889,0.9972951491427985,see base signal
+swipe,SN Swipe Finger Orientation_std,behaviour,SN Swipe Finger Orientation,1.0,98.61111111111111,0.006070466605377336,see base signal
+swipe,SN Swipe Finger Orientation_median,behaviour,SN Swipe Finger Orientation,1.0,95.83333333333334,0.9973120341529702,see base signal
+swipe,SN Swipe Finger Orientation_min,behaviour,SN Swipe Finger Orientation,1.0,94.44444444444444,0.997217657225992,see base signal
+swipe,SN Swipe Finger Orientation_max,behaviour,SN Swipe Finger Orientation,1.0,95.83333333333334,0.9973120341529702,see base signal
+swipe,SN Swipe Jerk_mean,pixel_scale,SN Swipe Jerk,27.5,0.0,0.017563135831859287,see base signal
+swipe,SN Swipe Jerk_std,pixel_scale,SN Swipe Jerk,27.5,0.0,0.01701622411743218,see base signal
+swipe,SN Swipe Jerk_median,pixel_scale,SN Swipe Jerk,27.5,0.0,0.33432924611576215,see base signal
+swipe,SN Swipe Jerk_min,pixel_scale,SN Swipe Jerk,27.5,0.0,0.2911150302661503,see base signal
+swipe,SN Swipe Jerk_max,pixel_scale,SN Swipe Jerk,27.5,0.0,0.016888412773986,see base signal
+swipe,SN Swipe Length_mean,pixel_scale,SN Swipe Length,27.5,0.0,0.4740767464087598,see base signal
+swipe,SN Swipe Length_std,pixel_scale,SN Swipe Length,27.5,0.0,0.37418088676675487,see base signal
+swipe,SN Swipe Length_median,pixel_scale,SN Swipe Length,27.5,0.0,0.45461096503529175,see base signal
+swipe,SN Swipe Length_min,pixel_scale,SN Swipe Length,27.5,0.0,0.3522711980317112,see base signal
+swipe,SN Swipe Length_max,pixel_scale,SN Swipe Length,27.5,0.0,0.4832773433633901,see base signal
+swipe,SN Swipe Path Curvature_mean,behaviour,SN Swipe Path Curvature,27.5,0.0,0.7437150837319778,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Curvature_std,behaviour,SN Swipe Path Curvature,27.5,0.0,0.21429245508461206,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Curvature_median,behaviour,SN Swipe Path Curvature,27.5,0.0,0.6843889849436724,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Curvature_min,behaviour,SN Swipe Path Curvature,27.5,0.0,0.8212281553193471,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Curvature_max,behaviour,SN Swipe Path Curvature,27.5,0.0,0.683999696560845,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Length_mean,pixel_scale,SN Swipe Path Length,27.5,0.0,0.4740767464087598,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Path Length_std,pixel_scale,SN Swipe Path Length,27.5,0.0,0.37418088676675487,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Path Length_median,pixel_scale,SN Swipe Path Length,27.5,0.0,0.45461096503529175,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Path Length_min,pixel_scale,SN Swipe Path Length,27.5,0.0,0.3522711980317112,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Path Length_max,pixel_scale,SN Swipe Path Length,27.5,0.0,0.4832773433633901,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Speed_mean,pixel_scale,SN Swipe Speed,27.5,0.0,0.40451589654055853,see base signal
+swipe,SN Swipe Speed_std,pixel_scale,SN Swipe Speed,27.5,0.0,0.059594905410983744,see base signal
+swipe,SN Swipe Speed_median,pixel_scale,SN Swipe Speed,27.5,0.0,0.44842325896209945,see base signal
+swipe,SN Swipe Speed_min,pixel_scale,SN Swipe Speed,27.5,0.0,0.3807834644410164,see base signal
+swipe,SN Swipe Speed_max,pixel_scale,SN Swipe Speed,27.5,0.0,0.08665824172830362,see base signal
+swipe,SN Swipe Straightness_mean,behaviour,SN Swipe Straightness,27.5,0.0,0.7437150837319778,see base signal
+swipe,SN Swipe Straightness_std,behaviour,SN Swipe Straightness,27.5,0.0,0.21429245508461206,see base signal
+swipe,SN Swipe Straightness_median,behaviour,SN Swipe Straightness,27.5,0.0,0.6843889849436724,see base signal
+swipe,SN Swipe Straightness_min,behaviour,SN Swipe Straightness,27.5,0.0,0.8212281553193471,see base signal
+swipe,SN Swipe Straightness_max,behaviour,SN Swipe Straightness,27.5,0.0,0.683999696560845,see base signal
+swipe,SN Swipe Time of Day Impact_mean,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,SN Swipe Time of Day Impact_std,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,SN Swipe Time of Day Impact_median,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,SN Swipe Time of Day Impact_min,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,SN Swipe Time of Day Impact_max,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,Screen Proportional Swipe Area Coverage_mean,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,65.27777777777779,1.014406751647975,gesture bbox area divided by total screen area (dimensionless)
+swipe,Screen Proportional Swipe Area Coverage_std,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,98.61111111111111,0.006070466605377332,gesture bbox area divided by total screen area (dimensionless)
+swipe,Screen Proportional Swipe Area Coverage_median,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,95.83333333333334,1.014388900768029,gesture bbox area divided by total screen area (dimensionless)
+swipe,Screen Proportional Swipe Area Coverage_min,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,95.83333333333334,1.014388900768029,gesture bbox area divided by total screen area (dimensionless)
+swipe,Screen Proportional Swipe Area Coverage_max,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,94.44444444444444,1.0144809080694808,gesture bbox area divided by total screen area (dimensionless)
+swipe,acceleration_mean,pixel_scale,acceleration,27.5,0.0,0.019587764915172827,"d(speed)/dt, px per second squared"
+swipe,acceleration_std,pixel_scale,acceleration,27.5,0.0,0.017223982962182454,"d(speed)/dt, px per second squared"
+swipe,acceleration_median,pixel_scale,acceleration,27.5,0.0,0.4233433489624637,"d(speed)/dt, px per second squared"
+swipe,acceleration_min,pixel_scale,acceleration,27.5,0.0,0.3649976668615379,"d(speed)/dt, px per second squared"
+swipe,acceleration_max,pixel_scale,acceleration,27.5,0.0,0.016679355638321486,"d(speed)/dt, px per second squared"
+swipe,angle_mean,behaviour,angle,27.5,0.0,0.26885312739136974,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,angle_std,behaviour,angle,27.5,0.0,0.3513236038906406,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,angle_median,behaviour,angle,27.5,0.0,0.19553268788104192,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,angle_min,behaviour,angle,27.5,0.0,0.2402311633019601,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,angle_max,behaviour,angle,27.5,0.0,0.2927571712677114,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,areaCoverage_mean,screen_geometry,areaCoverage,27.5,0.0,0.4161052270680653,bounding-box area of the gesture / screen area
+swipe,areaCoverage_std,screen_geometry,areaCoverage,27.5,0.0,0.41970282172729045,bounding-box area of the gesture / screen area
+swipe,areaCoverage_median,screen_geometry,areaCoverage,27.5,0.0,0.3676249341645633,bounding-box area of the gesture / screen area
+swipe,areaCoverage_min,screen_geometry,areaCoverage,27.5,0.0,0.15522606353971868,bounding-box area of the gesture / screen area
+swipe,areaCoverage_max,screen_geometry,areaCoverage,27.5,0.0,0.4502444396990312,bounding-box area of the gesture / screen area
+swipe,deceleration_mean,pixel_scale,deceleration,27.5,0.0,0.019587764915172827,"negative-going d(speed)/dt, px per second squared"
+swipe,deceleration_std,pixel_scale,deceleration,27.5,0.0,0.017223982962182454,"negative-going d(speed)/dt, px per second squared"
+swipe,deceleration_median,pixel_scale,deceleration,27.5,0.0,0.4233433489624637,"negative-going d(speed)/dt, px per second squared"
+swipe,deceleration_min,pixel_scale,deceleration,27.5,0.0,0.3649976668615379,"negative-going d(speed)/dt, px per second squared"
+swipe,deceleration_max,pixel_scale,deceleration,27.5,0.0,0.016679355638321486,"negative-going d(speed)/dt, px per second squared"
+swipe,distance_mean,pixel_scale,distance,27.5,0.0,0.4734220261557768,Euclidean |p_end - p_start| in device pixels
+swipe,distance_std,pixel_scale,distance,27.5,0.0,0.32208441865120996,Euclidean |p_end - p_start| in device pixels
+swipe,distance_median,pixel_scale,distance,27.5,0.0,0.45527446631485524,Euclidean |p_end - p_start| in device pixels
+swipe,distance_min,pixel_scale,distance,27.5,0.0,0.3670415063720989,Euclidean |p_end - p_start| in device pixels
+swipe,distance_max,pixel_scale,distance,27.5,0.0,0.46104881243731693,Euclidean |p_end - p_start| in device pixels
+swipe,duration_mean,behaviour,duration,27.5,0.0,0.6060766621135995,"t_end - t_start of the gesture, seconds"
+swipe,duration_std,behaviour,duration,27.5,0.0,0.3991893071244175,"t_end - t_start of the gesture, seconds"
+swipe,duration_median,behaviour,duration,19.5,0.0,0.7991720095055174,"t_end - t_start of the gesture, seconds"
+swipe,duration_min,behaviour,duration,16.0,0.0,0.49695566934615387,"t_end - t_start of the gesture, seconds"
+swipe,duration_max,behaviour,duration,22.5,0.0,0.3969997561528433,"t_end - t_start of the gesture, seconds"
+swipe,endX_mean,screen_geometry,endX,27.5,0.0,0.24882975392610512,"x-coordinate of the final contact point, device pixels"
+swipe,endX_std,screen_geometry,endX,27.5,0.0,0.28806273446213454,"x-coordinate of the final contact point, device pixels"
+swipe,endX_median,screen_geometry,endX,27.5,0.0,0.23683665241223983,"x-coordinate of the final contact point, device pixels"
+swipe,endX_min,screen_geometry,endX,27.5,0.0,0.2890975868900056,"x-coordinate of the final contact point, device pixels"
+swipe,endX_max,screen_geometry,endX,27.5,0.0,0.2367846669493976,"x-coordinate of the final contact point, device pixels"
+swipe,endY_mean,screen_geometry,endY,27.5,0.0,0.18704959232777557,"y-coordinate of the final contact point, device pixels"
+swipe,endY_std,screen_geometry,endY,27.5,0.0,0.22339974648810618,"y-coordinate of the final contact point, device pixels"
+swipe,endY_median,screen_geometry,endY,27.5,0.0,0.20028665144937335,"y-coordinate of the final contact point, device pixels"
+swipe,endY_min,screen_geometry,endY,27.5,0.0,0.19299921014176874,"y-coordinate of the final contact point, device pixels"
+swipe,endY_max,screen_geometry,endY,27.5,0.0,0.22181112265314226,"y-coordinate of the final contact point, device pixels"
+swipe,fingerOrientation_mean,behaviour,fingerOrientation,27.5,0.0,0.26885312739136974,"reported finger orientation at contact, degrees"
+swipe,fingerOrientation_std,behaviour,fingerOrientation,27.5,0.0,0.3513236038906406,"reported finger orientation at contact, degrees"
+swipe,fingerOrientation_median,behaviour,fingerOrientation,27.5,0.0,0.19553268788104192,"reported finger orientation at contact, degrees"
+swipe,fingerOrientation_min,behaviour,fingerOrientation,27.5,0.0,0.2402311633019601,"reported finger orientation at contact, degrees"
+swipe,fingerOrientation_max,behaviour,fingerOrientation,27.5,0.0,0.2927571712677114,"reported finger orientation at contact, degrees"
+swipe,initialX_mean,screen_geometry,initialX,27.5,0.0,0.4884661119354774,"x-coordinate of the first contact point, device pixels"
+swipe,initialX_std,screen_geometry,initialX,27.5,0.0,0.38344819368393973,"x-coordinate of the first contact point, device pixels"
+swipe,initialX_median,screen_geometry,initialX,27.0,0.0,0.40638990805230857,"x-coordinate of the first contact point, device pixels"
+swipe,initialX_min,screen_geometry,initialX,27.0,0.0,0.3811264207494136,"x-coordinate of the first contact point, device pixels"
+swipe,initialX_max,screen_geometry,initialX,25.5,0.0,0.626369065807999,"x-coordinate of the first contact point, device pixels"
+swipe,initialY_mean,screen_geometry,initialY,27.5,0.0,0.7958292232665616,"y-coordinate of the first contact point, device pixels"
+swipe,initialY_std,screen_geometry,initialY,27.5,0.0,0.1961020318955015,"y-coordinate of the first contact point, device pixels"
+swipe,initialY_median,screen_geometry,initialY,27.0,0.0,0.8069776107535648,"y-coordinate of the first contact point, device pixels"
+swipe,initialY_min,screen_geometry,initialY,26.0,0.0,0.6865229740344838,"y-coordinate of the first contact point, device pixels"
+swipe,initialY_max,screen_geometry,initialY,27.5,0.0,0.5773198124392935,"y-coordinate of the first contact point, device pixels"
+swipe,jerk_mean,pixel_scale,jerk,27.5,0.0,0.016912421834674167,"d(acceleration)/dt, px per second cubed"
+swipe,jerk_std,pixel_scale,jerk,27.5,0.0,0.016584106867503223,"d(acceleration)/dt, px per second cubed"
+swipe,jerk_median,pixel_scale,jerk,27.5,0.0,0.35015302259287595,"d(acceleration)/dt, px per second cubed"
+swipe,jerk_min,pixel_scale,jerk,27.5,0.0,0.29642814189122024,"d(acceleration)/dt, px per second cubed"
+swipe,jerk_max,pixel_scale,jerk,27.5,0.0,0.016514961269081682,"d(acceleration)/dt, px per second cubed"
+swipe,movementVariability_mean,pixel_scale,movementVariability,27.5,0.0,0.3961144111729686,"standard deviation of the instantaneous speed profile, px/s"
+swipe,movementVariability_std,pixel_scale,movementVariability,27.5,0.0,0.3565268631084147,"standard deviation of the instantaneous speed profile, px/s"
+swipe,movementVariability_median,pixel_scale,movementVariability,27.5,0.0,0.3744300652436326,"standard deviation of the instantaneous speed profile, px/s"
+swipe,movementVariability_min,pixel_scale,movementVariability,27.5,0.0,0.1824016764520286,"standard deviation of the instantaneous speed profile, px/s"
+swipe,movementVariability_max,pixel_scale,movementVariability,27.5,0.0,0.4168129296779521,"standard deviation of the instantaneous speed profile, px/s"
+swipe,speed_mean,pixel_scale,speed,27.5,0.0,0.43757623452591143,"path length / duration, px per second"
+swipe,speed_std,pixel_scale,speed,27.5,0.0,0.06382754691402762,"path length / duration, px per second"
+swipe,speed_median,pixel_scale,speed,27.5,0.0,0.46842825922568043,"path length / duration, px per second"
+swipe,speed_min,pixel_scale,speed,27.5,0.0,0.3994905136711716,"path length / duration, px per second"
+swipe,speed_max,pixel_scale,speed,27.5,0.0,0.10271198525139151,"path length / duration, px per second"
+swipe,straightness_mean,behaviour,straightness,27.5,0.0,0.2965000084989111,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,straightness_std,behaviour,straightness,27.5,0.0,0.17396956012564163,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,straightness_median,behaviour,straightness,27.5,0.0,0.28156230606281674,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,straightness_min,behaviour,straightness,27.5,0.0,0.2437043066090309,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,straightness_max,behaviour,straightness,27.5,0.0,0.19165857895291377,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,timeOfDayImpact_mean,behaviour,timeOfDayImpact,20.0,0.0,0.45097103031386876,collection-time covariate supplied by the platform
+swipe,timeOfDayImpact_std,behaviour,timeOfDayImpact,6.0,1.3888888888888888,0.2383531412318889,collection-time covariate supplied by the platform
+swipe,timeOfDayImpact_median,behaviour,timeOfDayImpact,17.5,0.0,0.45095710549520956,collection-time covariate supplied by the platform
+swipe,timeOfDayImpact_min,behaviour,timeOfDayImpact,18.0,0.0,0.4509989382998601,collection-time covariate supplied by the platform
+swipe,timeOfDayImpact_max,behaviour,timeOfDayImpact,17.0,0.0,0.450894035722315,collection-time covariate supplied by the platform
+swipe,SN Swipe Acceleration_iqr,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.28253120424721107,see base signal
+swipe,SN Swipe Angle_iqr,behaviour,SN Swipe Angle,27.5,0.0,0.34430232459519466,see base signal
+swipe,SN Swipe Deceleration_iqr,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.28253120424721107,see base signal
+swipe,SN Swipe Duration_iqr,behaviour,SN Swipe Duration,27.0,0.0,0.4460503015936226,see base signal
+swipe,SN Swipe Finger Movement Variability_iqr,pixel_scale,SN Swipe Finger Movement Variability,1.0,100.0,,see base signal
+swipe,SN Swipe Finger Orientation_iqr,behaviour,SN Swipe Finger Orientation,1.0,100.0,,see base signal
+swipe,SN Swipe Jerk_iqr,pixel_scale,SN Swipe Jerk,27.5,0.0,0.2400472216109427,see base signal
+swipe,SN Swipe Length_iqr,pixel_scale,SN Swipe Length,27.5,0.0,0.3074002262194804,see base signal
+swipe,SN Swipe Path Curvature_iqr,behaviour,SN Swipe Path Curvature,27.5,0.0,0.19332620195224037,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Length_iqr,pixel_scale,SN Swipe Path Length,27.5,0.0,0.3074002262194804,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Speed_iqr,pixel_scale,SN Swipe Speed,27.5,0.0,0.3086111259139516,see base signal
+swipe,SN Swipe Straightness_iqr,behaviour,SN Swipe Straightness,27.5,0.0,0.19332620195224037,see base signal
+swipe,SN Swipe Time of Day Impact_iqr,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,Screen Proportional Swipe Area Coverage_iqr,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,100.0,,gesture bbox area divided by total screen area (dimensionless)
+swipe,acceleration_iqr,pixel_scale,acceleration,27.5,0.0,0.3141142760220702,"d(speed)/dt, px per second squared"
+swipe,angle_iqr,behaviour,angle,27.5,0.0,0.3421400982856349,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,areaCoverage_iqr,screen_geometry,areaCoverage,27.5,0.0,0.36037338514879846,bounding-box area of the gesture / screen area
+swipe,deceleration_iqr,pixel_scale,deceleration,27.5,0.0,0.3141142760220702,"negative-going d(speed)/dt, px per second squared"
+swipe,distance_iqr,pixel_scale,distance,27.5,0.0,0.2524515550108152,Euclidean |p_end - p_start| in device pixels
+swipe,duration_iqr,behaviour,duration,25.5,0.0,0.44605030159362274,"t_end - t_start of the gesture, seconds"
+swipe,endX_iqr,screen_geometry,endX,27.5,0.0,0.30301834760699226,"x-coordinate of the final contact point, device pixels"
+swipe,endY_iqr,screen_geometry,endY,27.5,0.0,0.1768380083381697,"y-coordinate of the final contact point, device pixels"
+swipe,fingerOrientation_iqr,behaviour,fingerOrientation,27.5,0.0,0.3421400982856349,"reported finger orientation at contact, degrees"
+swipe,initialX_iqr,screen_geometry,initialX,27.5,0.0,0.3531096783168026,"x-coordinate of the first contact point, device pixels"
+swipe,initialY_iqr,screen_geometry,initialY,27.0,0.0,0.17481039036889273,"y-coordinate of the first contact point, device pixels"
+swipe,jerk_iqr,pixel_scale,jerk,27.5,0.0,0.26992071173362214,"d(acceleration)/dt, px per second cubed"
+swipe,movementVariability_iqr,pixel_scale,movementVariability,27.5,0.0,0.2847244081507024,"standard deviation of the instantaneous speed profile, px/s"
+swipe,speed_iqr,pixel_scale,speed,27.5,0.0,0.2916645629281542,"path length / duration, px per second"
+swipe,straightness_iqr,behaviour,straightness,27.5,0.0,0.15766442490047927,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,timeOfDayImpact_iqr,behaviour,timeOfDayImpact,3.0,15.277777777777779,0.11736738783399359,collection-time covariate supplied by the platform
+swipe,SN Swipe Acceleration_skew,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.16956751336000345,see base signal
+swipe,SN Swipe Angle_skew,behaviour,SN Swipe Angle,27.5,0.0,0.19036535973498778,see base signal
+swipe,SN Swipe Deceleration_skew,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.16956751336000345,see base signal
+swipe,SN Swipe Duration_skew,behaviour,SN Swipe Duration,27.5,0.0,0.16394906494255015,see base signal
+swipe,SN Swipe Finger Movement Variability_skew,pixel_scale,SN Swipe Finger Movement Variability,1.0,98.61111111111111,0.006070466605377332,see base signal
+swipe,SN Swipe Finger Orientation_skew,behaviour,SN Swipe Finger Orientation,1.0,98.61111111111111,0.006070466605377332,see base signal
+swipe,SN Swipe Jerk_skew,pixel_scale,SN Swipe Jerk,27.5,0.0,0.14111563699439797,see base signal
+swipe,SN Swipe Length_skew,pixel_scale,SN Swipe Length,27.5,0.0,0.12980892278749626,see base signal
+swipe,SN Swipe Path Curvature_skew,behaviour,SN Swipe Path Curvature,27.5,0.0,0.15433361296597808,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Length_skew,pixel_scale,SN Swipe Path Length,27.5,0.0,0.12980892278749626,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Speed_skew,pixel_scale,SN Swipe Speed,27.5,0.0,0.15846077463760277,see base signal
+swipe,SN Swipe Straightness_skew,behaviour,SN Swipe Straightness,27.5,0.0,0.15433361296597808,see base signal
+swipe,SN Swipe Time of Day Impact_skew,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,Screen Proportional Swipe Area Coverage_skew,screen_geometry,Screen Proportional Swipe Area Coverage,1.0,98.61111111111111,0.006070466605377332,gesture bbox area divided by total screen area (dimensionless)
+swipe,acceleration_skew,pixel_scale,acceleration,27.5,0.0,0.16956800035409722,"d(speed)/dt, px per second squared"
+swipe,angle_skew,behaviour,angle,27.5,0.0,0.1902220375192633,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,areaCoverage_skew,screen_geometry,areaCoverage,27.5,0.0,0.1592384163679196,bounding-box area of the gesture / screen area
+swipe,deceleration_skew,pixel_scale,deceleration,27.5,0.0,0.16956800035409722,"negative-going d(speed)/dt, px per second squared"
+swipe,distance_skew,pixel_scale,distance,27.5,0.0,0.12980961874085567,Euclidean |p_end - p_start| in device pixels
+swipe,duration_skew,behaviour,duration,27.5,0.0,0.16394906494255043,"t_end - t_start of the gesture, seconds"
+swipe,endX_skew,screen_geometry,endX,27.5,0.0,0.24889877922123155,"x-coordinate of the final contact point, device pixels"
+swipe,endY_skew,screen_geometry,endY,27.5,0.0,0.19839022181110097,"y-coordinate of the final contact point, device pixels"
+swipe,fingerOrientation_skew,behaviour,fingerOrientation,27.5,0.0,0.1902220375192633,"reported finger orientation at contact, degrees"
+swipe,initialX_skew,screen_geometry,initialX,27.5,0.0,0.19504233381771197,"x-coordinate of the first contact point, device pixels"
+swipe,initialY_skew,screen_geometry,initialY,27.5,0.0,0.19932516487457078,"y-coordinate of the first contact point, device pixels"
+swipe,jerk_skew,pixel_scale,jerk,27.5,0.0,0.14111603992395294,"d(acceleration)/dt, px per second cubed"
+swipe,movementVariability_skew,pixel_scale,movementVariability,27.5,0.0,0.14210078295086487,"standard deviation of the instantaneous speed profile, px/s"
+swipe,speed_skew,pixel_scale,speed,27.5,0.0,0.15846140474819917,"path length / duration, px per second"
+swipe,straightness_skew,behaviour,straightness,27.5,0.0,0.15434414075109787,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,timeOfDayImpact_skew,behaviour,timeOfDayImpact,6.0,1.3888888888888888,0.0856854781776722,collection-time covariate supplied by the platform
+swipe,SN Swipe Acceleration_kurt,pixel_scale,SN Swipe Acceleration,27.5,0.0,0.12727814221723388,see base signal
+swipe,SN Swipe Angle_kurt,behaviour,SN Swipe Angle,27.5,0.0,0.19979872835000903,see base signal
+swipe,SN Swipe Deceleration_kurt,pixel_scale,SN Swipe Deceleration,27.5,0.0,0.12727814221723388,see base signal
+swipe,SN Swipe Duration_kurt,behaviour,SN Swipe Duration,27.5,0.0,0.11124622276763518,see base signal
+swipe,SN Swipe Finger Movement Variability_kurt,pixel_scale,SN Swipe Finger Movement Variability,1.0,88.88888888888889,0.6272052236950245,see base signal
+swipe,SN Swipe Finger Orientation_kurt,behaviour,SN Swipe Finger Orientation,1.0,88.88888888888889,0.6272052236950245,see base signal
+swipe,SN Swipe Jerk_kurt,pixel_scale,SN Swipe Jerk,27.5,0.0,0.11340712716559385,see base signal
+swipe,SN Swipe Length_kurt,pixel_scale,SN Swipe Length,27.5,0.0,0.047951947754793105,see base signal
+swipe,SN Swipe Path Curvature_kurt,behaviour,SN Swipe Path Curvature,27.5,0.0,0.09353437521824827,"integrated absolute heading change / path length, rad per px"
+swipe,SN Swipe Path Length_kurt,pixel_scale,SN Swipe Path Length,27.5,0.0,0.047951947754793105,"sum_i |p_i - p_{i-1}| along the sampled trajectory, px"
+swipe,SN Swipe Speed_kurt,pixel_scale,SN Swipe Speed,27.5,0.0,0.08531875264010279,see base signal
+swipe,SN Swipe Straightness_kurt,behaviour,SN Swipe Straightness,27.5,0.0,0.09353437521824827,see base signal
+swipe,SN Swipe Time of Day Impact_kurt,behaviour,SN Swipe Time of Day Impact,1.0,100.0,,see base signal
+swipe,Screen Proportional Swipe Area Coverage_kurt,screen_geometry,Screen Proportional Swipe Area Coverage,2.0,43.05555555555556,0.719141093141251,gesture bbox area divided by total screen area (dimensionless)
+swipe,acceleration_kurt,pixel_scale,acceleration,27.5,0.0,0.12728055176292719,"d(speed)/dt, px per second squared"
+swipe,angle_kurt,behaviour,angle,27.5,0.0,0.1996995290801727,"atan2(dy, dx) of the dominant direction, degrees"
+swipe,areaCoverage_kurt,screen_geometry,areaCoverage,27.5,0.0,0.09645457534008126,bounding-box area of the gesture / screen area
+swipe,deceleration_kurt,pixel_scale,deceleration,27.5,0.0,0.12728055176292719,"negative-going d(speed)/dt, px per second squared"
+swipe,distance_kurt,pixel_scale,distance,27.5,0.0,0.047950874137903436,Euclidean |p_end - p_start| in device pixels
+swipe,duration_kurt,behaviour,duration,27.5,0.0,0.11124622276763521,"t_end - t_start of the gesture, seconds"
+swipe,endX_kurt,screen_geometry,endX,27.5,0.0,0.19734397207443086,"x-coordinate of the final contact point, device pixels"
+swipe,endY_kurt,screen_geometry,endY,27.5,0.0,0.14769873556260843,"y-coordinate of the final contact point, device pixels"
+swipe,fingerOrientation_kurt,behaviour,fingerOrientation,27.5,0.0,0.1996995290801727,"reported finger orientation at contact, degrees"
+swipe,initialX_kurt,screen_geometry,initialX,27.5,0.0,0.20628001162883644,"x-coordinate of the first contact point, device pixels"
+swipe,initialY_kurt,screen_geometry,initialY,27.5,0.0,0.09871906910797792,"y-coordinate of the first contact point, device pixels"
+swipe,jerk_kurt,pixel_scale,jerk,27.5,0.0,0.11340836939694922,"d(acceleration)/dt, px per second cubed"
+swipe,movementVariability_kurt,pixel_scale,movementVariability,27.5,0.0,0.06491347570599369,"standard deviation of the instantaneous speed profile, px/s"
+swipe,speed_kurt,pixel_scale,speed,27.5,0.0,0.08531684486978573,"path length / duration, px per second"
+swipe,straightness_kurt,behaviour,straightness,27.5,0.0,0.09353058999363056,"Euclidean distance / path length, dimensionless in [0,1]"
+swipe,timeOfDayImpact_kurt,behaviour,timeOfDayImpact,7.0,0.0,0.08676937567316445,collection-time covariate supplied by the platform
+swipe,tod_hour_norm,clock,tod_hour_norm,18.0,0.0,0.45100050991713686,clock feature derived from session start time
+swipe,tod_hour_sin,clock,tod_hour_sin,18.0,0.0,0.3369005703568419,clock feature derived from session start time
+swipe,tod_hour_cos,clock,tod_hour_cos,18.0,0.0,0.46174946516697324,clock feature derived from session start time
+swipe,tod_is_night,clock,tod_is_night,1.0,54.166666666666664,0.47613770656697857,clock feature derived from session start time
+swipe,tod_weekday,clock,tod_weekday,4.0,2.7777777777777777,0.39791661572151316,clock feature derived from session start time
+tap,Latency_mean,behaviour,Latency,30.0,0.0,0.4781288580180965,"interval from stimulus onset to first contact, ms"
+tap,Latency_std,behaviour,Latency,30.0,0.0,0.1752955850758534,"interval from stimulus onset to first contact, ms"
+tap,Latency_median,behaviour,Latency,17.0,0.0,0.47404344717317487,"interval from stimulus onset to first contact, ms"
+tap,Latency_min,behaviour,Latency,15.0,0.0,0.4328514462070767,"interval from stimulus onset to first contact, ms"
+tap,Latency_max,behaviour,Latency,20.0,0.0,0.20473010638656208,"interval from stimulus onset to first contact, ms"
+tap,TapDuration_mean,behaviour,TapDuration,30.0,0.0,0.4781545649017988,"contact release time minus contact press time, ms"
+tap,TapDuration_std,behaviour,TapDuration,30.0,0.0,0.17530777106907575,"contact release time minus contact press time, ms"
+tap,TapDuration_median,behaviour,TapDuration,17.0,0.0,0.4740297055842471,"contact release time minus contact press time, ms"
+tap,TapDuration_min,behaviour,TapDuration,15.0,0.0,0.4331170195245169,"contact release time minus contact press time, ms"
+tap,TapDuration_max,behaviour,TapDuration,20.0,0.0,0.20475086282180172,"contact release time minus contact press time, ms"
+tap,TapFinalGlobalLocationX_mean,screen_geometry,TapFinalGlobalLocationX,30.0,0.0,0.44818104541397547,see base signal
+tap,TapFinalGlobalLocationX_std,screen_geometry,TapFinalGlobalLocationX,30.0,0.0,0.2991590410778629,see base signal
+tap,TapFinalGlobalLocationX_median,screen_geometry,TapFinalGlobalLocationX,28.0,0.0,0.2988211949776055,see base signal
+tap,TapFinalGlobalLocationX_min,screen_geometry,TapFinalGlobalLocationX,25.5,0.0,0.4252896835705653,see base signal
+tap,TapFinalGlobalLocationX_max,screen_geometry,TapFinalGlobalLocationX,25.5,0.0,0.6132096693655399,see base signal
+tap,TapFinalGlobalLocationY_mean,screen_geometry,TapFinalGlobalLocationY,29.5,0.0,0.3025595597110411,see base signal
+tap,TapFinalGlobalLocationY_std,screen_geometry,TapFinalGlobalLocationY,30.0,0.0,0.3006629777599156,see base signal
+tap,TapFinalGlobalLocationY_median,screen_geometry,TapFinalGlobalLocationY,28.0,0.0,0.22227209928592095,see base signal
+tap,TapFinalGlobalLocationY_min,screen_geometry,TapFinalGlobalLocationY,25.0,0.0,0.41863924024014193,see base signal
+tap,TapFinalGlobalLocationY_max,screen_geometry,TapFinalGlobalLocationY,25.0,0.0,0.38112897122242684,see base signal
+tap,TapFinalLocalLocationX_mean,screen_geometry,TapFinalLocalLocationX,30.0,0.0,0.5128049749806018,see base signal
+tap,TapFinalLocalLocationX_std,screen_geometry,TapFinalLocalLocationX,30.0,0.0,0.5395533384118044,see base signal
+tap,TapFinalLocalLocationX_median,screen_geometry,TapFinalLocalLocationX,28.5,0.0,0.44628015018412964,see base signal
+tap,TapFinalLocalLocationX_min,screen_geometry,TapFinalLocalLocationX,25.0,0.0,0.5007596556733106,see base signal
+tap,TapFinalLocalLocationX_max,screen_geometry,TapFinalLocalLocationX,26.5,0.0,0.5534926854882771,see base signal
+tap,TapFinalLocalLocationY_mean,screen_geometry,TapFinalLocalLocationY,30.0,0.0,0.5517416495421055,see base signal
+tap,TapFinalLocalLocationY_std,screen_geometry,TapFinalLocalLocationY,30.0,0.0,0.5787185260233884,see base signal
+tap,TapFinalLocalLocationY_median,screen_geometry,TapFinalLocalLocationY,27.5,0.0,0.5128280726239676,see base signal
+tap,TapFinalLocalLocationY_min,screen_geometry,TapFinalLocalLocationY,26.5,0.0,0.5233971571316588,see base signal
+tap,TapFinalLocalLocationY_max,screen_geometry,TapFinalLocalLocationY,25.5,0.0,0.5656036884937229,see base signal
+tap,TapGlobalMovementX_mean,pixel_scale,TapGlobalMovementX,22.5,1.1111111111111112,0.5459373850566681,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementX_std,pixel_scale,TapGlobalMovementX,23.5,1.1111111111111112,0.6845811530879408,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementX_median,pixel_scale,TapGlobalMovementX,2.0,45.55555555555556,0.7188949535251308,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementX_min,pixel_scale,TapGlobalMovementX,14.0,5.555555555555555,0.5386014247384066,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementX_max,pixel_scale,TapGlobalMovementX,17.0,1.1111111111111112,0.5961531230585831,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementY_mean,pixel_scale,TapGlobalMovementY,22.0,1.1111111111111112,0.39928751600707457,"y displacement during contact, global frame, px"
+tap,TapGlobalMovementY_std,pixel_scale,TapGlobalMovementY,22.5,1.1111111111111112,0.7256115862000981,"y displacement during contact, global frame, px"
+tap,TapGlobalMovementY_median,pixel_scale,TapGlobalMovementY,2.0,41.11111111111111,0.2307723944676279,"y displacement during contact, global frame, px"
+tap,TapGlobalMovementY_min,pixel_scale,TapGlobalMovementY,14.0,1.1111111111111112,0.6148711673088129,"y displacement during contact, global frame, px"
+tap,TapGlobalMovementY_max,pixel_scale,TapGlobalMovementY,16.0,4.444444444444445,0.5714826789217041,"y displacement during contact, global frame, px"
+tap,TapInitialGlobalLocationX_mean,screen_geometry,TapInitialGlobalLocationX,30.0,0.0,0.472109537179114,see base signal
+tap,TapInitialGlobalLocationX_std,screen_geometry,TapInitialGlobalLocationX,30.0,0.0,0.32496329158184767,see base signal
+tap,TapInitialGlobalLocationX_median,screen_geometry,TapInitialGlobalLocationX,29.5,0.0,0.306422400371402,see base signal
+tap,TapInitialGlobalLocationX_min,screen_geometry,TapInitialGlobalLocationX,24.5,0.0,0.4129194196640666,see base signal
+tap,TapInitialGlobalLocationX_max,screen_geometry,TapInitialGlobalLocationX,26.0,0.0,0.5948332830764118,see base signal
+tap,TapInitialGlobalLocationY_mean,screen_geometry,TapInitialGlobalLocationY,30.0,0.0,0.303257665527774,see base signal
+tap,TapInitialGlobalLocationY_std,screen_geometry,TapInitialGlobalLocationY,30.0,0.0,0.29997367720571544,see base signal
+tap,TapInitialGlobalLocationY_median,screen_geometry,TapInitialGlobalLocationY,28.0,0.0,0.21552655573426605,see base signal
+tap,TapInitialGlobalLocationY_min,screen_geometry,TapInitialGlobalLocationY,25.5,0.0,0.4123921508404354,see base signal
+tap,TapInitialGlobalLocationY_max,screen_geometry,TapInitialGlobalLocationY,25.0,0.0,0.3770475208393874,see base signal
+tap,TapInitialLocalLocationX_mean,screen_geometry,TapInitialLocalLocationX,30.0,0.0,0.4791703758304288,see base signal
+tap,TapInitialLocalLocationX_std,screen_geometry,TapInitialLocalLocationX,30.0,0.0,0.4995683958102676,see base signal
+tap,TapInitialLocalLocationX_median,screen_geometry,TapInitialLocalLocationX,27.5,0.0,0.4159732082336338,see base signal
+tap,TapInitialLocalLocationX_min,screen_geometry,TapInitialLocalLocationX,26.0,0.0,0.4427380234177794,see base signal
+tap,TapInitialLocalLocationX_max,screen_geometry,TapInitialLocalLocationX,26.0,0.0,0.532584222879441,see base signal
+tap,TapInitialLocalLocationY_mean,screen_geometry,TapInitialLocalLocationY,30.0,0.0,0.5235277213830035,see base signal
+tap,TapInitialLocalLocationY_std,screen_geometry,TapInitialLocalLocationY,30.0,0.0,0.5468650953718677,see base signal
+tap,TapInitialLocalLocationY_median,screen_geometry,TapInitialLocalLocationY,27.5,0.0,0.481236895933758,see base signal
+tap,TapInitialLocalLocationY_min,screen_geometry,TapInitialLocalLocationY,26.5,0.0,0.48555406680635,see base signal
+tap,TapInitialLocalLocationY_max,screen_geometry,TapInitialLocalLocationY,26.0,0.0,0.5264146497538508,see base signal
+tap,TapLocalMovementX_mean,pixel_scale,TapLocalMovementX,22.5,1.1111111111111112,0.42255917217835526,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementX_std,pixel_scale,TapLocalMovementX,23.5,1.1111111111111112,0.912426463359897,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementX_median,pixel_scale,TapLocalMovementX,2.0,44.44444444444444,0.4445729174957601,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementX_min,pixel_scale,TapLocalMovementX,14.0,5.555555555555555,0.7828454746381012,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementX_max,pixel_scale,TapLocalMovementX,17.5,1.1111111111111112,0.7768422128898961,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_mean,pixel_scale,TapLocalMovementY,22.0,1.1111111111111112,0.12908744148268608,"y displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_std,pixel_scale,TapLocalMovementY,22.5,1.1111111111111112,0.858705915272956,"y displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_median,pixel_scale,TapLocalMovementY,2.0,45.55555555555556,0.27965937705929045,"y displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_min,pixel_scale,TapLocalMovementY,14.0,1.1111111111111112,0.752383625512932,"y displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_max,pixel_scale,TapLocalMovementY,16.0,4.444444444444445,0.7719085823604122,"y displacement during contact, target-local frame, px"
+tap,TapRepeatRate/2Seconds_mean,behaviour,TapRepeatRate/2Seconds,27.5,0.0,0.8410159231331537,count of taps within a trailing 2-second window
+tap,TapRepeatRate/2Seconds_std,behaviour,TapRepeatRate/2Seconds,28.5,0.0,0.9137193032934985,count of taps within a trailing 2-second window
+tap,TapRepeatRate/2Seconds_median,behaviour,TapRepeatRate/2Seconds,10.0,1.1111111111111112,0.8392295122341559,count of taps within a trailing 2-second window
+tap,TapRepeatRate/2Seconds_min,behaviour,TapRepeatRate/2Seconds,1.0,92.22222222222223,0.15665360948791182,count of taps within a trailing 2-second window
+tap,TapRepeatRate/2Seconds_max,behaviour,TapRepeatRate/2Seconds,9.0,0.0,0.881594968993813,count of taps within a trailing 2-second window
+tap,TapSpeed_mean,pixel_scale,TapSpeed,1.0,73.33333333333333,0.8059211800531906,"tap displacement / contact duration, px per ms"
+tap,TapSpeed_std,pixel_scale,TapSpeed,1.0,73.33333333333333,0.6537195785189227,"tap displacement / contact duration, px per ms"
+tap,TapSpeed_median,pixel_scale,TapSpeed,1.0,95.55555555555556,0.5803012983996895,"tap displacement / contact duration, px per ms"
+tap,TapSpeed_min,pixel_scale,TapSpeed,1.0,95.55555555555556,0.7020543222284742,"tap displacement / contact duration, px per ms"
+tap,TapSpeed_max,pixel_scale,TapSpeed,1.0,73.33333333333333,0.664072682051298,"tap displacement / contact duration, px per ms"
+tap,_targetSizeAre_mean,app_layout,_targetSizeAre,2.0,26.666666666666668,1.1031178589126411,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,_targetSizeAre_std,app_layout,_targetSizeAre,1.0,100.0,,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,_targetSizeAre_median,app_layout,_targetSizeAre,1.0,97.77777777777777,1.1031178589126411,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,_targetSizeAre_min,app_layout,_targetSizeAre,1.0,97.77777777777777,1.1031178589126411,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,_targetSizeAre_max,app_layout,_targetSizeAre,1.0,97.77777777777777,1.1031178589126411,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,normalizedX_mean,screen_geometry,normalizedX,30.0,0.0,0.1989897039733538,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedX_std,screen_geometry,normalizedX,30.0,0.0,0.25877513908718336,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedX_median,screen_geometry,normalizedX,29.5,0.0,0.15647776325739043,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedX_min,screen_geometry,normalizedX,24.5,0.0,0.2886740060695812,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedX_max,screen_geometry,normalizedX,26.0,0.0,0.2705568961434898,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedY_mean,screen_geometry,normalizedY,30.0,0.0,0.5432589591511344,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,normalizedY_std,screen_geometry,normalizedY,30.0,0.0,0.2523824210575672,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,normalizedY_median,screen_geometry,normalizedY,29.0,0.0,0.4150084021376916,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,normalizedY_min,screen_geometry,normalizedY,25.5,0.0,0.636284597931796,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,normalizedY_max,screen_geometry,normalizedY,25.0,0.0,0.4761544031982919,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,tapDrift_mean,pixel_scale,tapDrift,30.0,0.0,0.28690241076966777,"|p_release - p_press| within one contact, px"
+tap,tapDrift_std,pixel_scale,tapDrift,30.0,0.0,0.2871009076569526,"|p_release - p_press| within one contact, px"
+tap,tapDrift_median,pixel_scale,tapDrift,30.0,0.0,0.22200117813633893,"|p_release - p_press| within one contact, px"
+tap,tapDrift_min,pixel_scale,tapDrift,30.0,0.0,0.3895611363931822,"|p_release - p_press| within one contact, px"
+tap,tapDrift_max,pixel_scale,tapDrift,30.0,0.0,0.39304684421610214,"|p_release - p_press| within one contact, px"
+tap,Latency_iqr,behaviour,Latency,23.0,0.0,0.24091643988052902,"interval from stimulus onset to first contact, ms"
+tap,TapDuration_iqr,behaviour,TapDuration,23.0,0.0,0.2410627212111742,"contact release time minus contact press time, ms"
+tap,TapFinalGlobalLocationX_iqr,screen_geometry,TapFinalGlobalLocationX,30.0,0.0,0.22889775814151136,see base signal
+tap,TapFinalGlobalLocationY_iqr,screen_geometry,TapFinalGlobalLocationY,29.5,0.0,0.25587541256364976,see base signal
+tap,TapFinalLocalLocationX_iqr,screen_geometry,TapFinalLocalLocationX,29.5,0.0,0.5247152749974454,see base signal
+tap,TapFinalLocalLocationY_iqr,screen_geometry,TapFinalLocalLocationY,30.0,0.0,0.5845722100633108,see base signal
+tap,TapGlobalMovementX_iqr,pixel_scale,TapGlobalMovementX,10.0,17.77777777777778,0.9544739297698571,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementY_iqr,pixel_scale,TapGlobalMovementY,10.0,21.11111111111111,0.9794909296233254,"y displacement during contact, global frame, px"
+tap,TapInitialGlobalLocationX_iqr,screen_geometry,TapInitialGlobalLocationX,28.5,0.0,0.249654850353749,see base signal
+tap,TapInitialGlobalLocationY_iqr,screen_geometry,TapInitialGlobalLocationY,29.5,0.0,0.2461411430286806,see base signal
+tap,TapInitialLocalLocationX_iqr,screen_geometry,TapInitialLocalLocationX,29.0,0.0,0.4565456954557685,see base signal
+tap,TapInitialLocalLocationY_iqr,screen_geometry,TapInitialLocalLocationY,30.0,0.0,0.5434496516270974,see base signal
+tap,TapLocalMovementX_iqr,pixel_scale,TapLocalMovementX,10.0,18.88888888888889,1.1258192517021328,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_iqr,pixel_scale,TapLocalMovementY,10.0,21.11111111111111,1.0515679871730828,"y displacement during contact, target-local frame, px"
+tap,TapRepeatRate/2Seconds_iqr,behaviour,TapRepeatRate/2Seconds,14.0,0.0,0.4702931140921707,count of taps within a trailing 2-second window
+tap,TapSpeed_iqr,pixel_scale,TapSpeed,1.0,90.0,0.307627747495946,"tap displacement / contact duration, px per ms"
+tap,_targetSizeAre_iqr,app_layout,_targetSizeAre,1.0,100.0,,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,normalizedX_iqr,screen_geometry,normalizedX,30.0,0.0,0.23467978218228538,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedY_iqr,screen_geometry,normalizedY,30.0,0.0,0.22024686388633846,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,tapDrift_iqr,pixel_scale,tapDrift,30.0,0.0,0.19435629250846315,"|p_release - p_press| within one contact, px"
+tap,Latency_skew,behaviour,Latency,30.0,0.0,0.20373974833058706,"interval from stimulus onset to first contact, ms"
+tap,TapDuration_skew,behaviour,TapDuration,30.0,0.0,0.19918713969020832,"contact release time minus contact press time, ms"
+tap,TapFinalGlobalLocationX_skew,screen_geometry,TapFinalGlobalLocationX,30.0,0.0,0.07390846609958918,see base signal
+tap,TapFinalGlobalLocationY_skew,screen_geometry,TapFinalGlobalLocationY,30.0,0.0,0.08288418471169494,see base signal
+tap,TapFinalLocalLocationX_skew,screen_geometry,TapFinalLocalLocationX,30.0,0.0,0.07785934944756483,see base signal
+tap,TapFinalLocalLocationY_skew,screen_geometry,TapFinalLocalLocationY,30.0,0.0,0.07844005780481571,see base signal
+tap,TapGlobalMovementX_skew,pixel_scale,TapGlobalMovementX,23.5,1.1111111111111112,0.06425098474649435,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementY_skew,pixel_scale,TapGlobalMovementY,22.5,1.1111111111111112,0.07257723367302936,"y displacement during contact, global frame, px"
+tap,TapInitialGlobalLocationX_skew,screen_geometry,TapInitialGlobalLocationX,30.0,0.0,0.12050900890113014,see base signal
+tap,TapInitialGlobalLocationY_skew,screen_geometry,TapInitialGlobalLocationY,30.0,0.0,0.08040523662484382,see base signal
+tap,TapInitialLocalLocationX_skew,screen_geometry,TapInitialLocalLocationX,30.0,0.0,0.0765910763463343,see base signal
+tap,TapInitialLocalLocationY_skew,screen_geometry,TapInitialLocalLocationY,30.0,0.0,0.08738100126923647,see base signal
+tap,TapLocalMovementX_skew,pixel_scale,TapLocalMovementX,23.5,1.1111111111111112,0.06401829086790954,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_skew,pixel_scale,TapLocalMovementY,22.5,1.1111111111111112,0.0720406541073183,"y displacement during contact, target-local frame, px"
+tap,TapRepeatRate/2Seconds_skew,behaviour,TapRepeatRate/2Seconds,29.0,0.0,0.379889109002289,count of taps within a trailing 2-second window
+tap,TapSpeed_skew,pixel_scale,TapSpeed,1.0,73.33333333333333,0.23092480286716696,"tap displacement / contact duration, px per ms"
+tap,_targetSizeAre_skew,app_layout,_targetSizeAre,1.0,100.0,,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,normalizedX_skew,screen_geometry,normalizedX,30.0,0.0,0.12050882347903066,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedY_skew,screen_geometry,normalizedY,30.0,0.0,0.08040523686866397,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,tapDrift_skew,pixel_scale,tapDrift,30.0,0.0,0.06883345275723615,"|p_release - p_press| within one contact, px"
+tap,Latency_kurt,behaviour,Latency,28.5,0.0,0.09593922464935678,"interval from stimulus onset to first contact, ms"
+tap,TapDuration_kurt,behaviour,TapDuration,28.5,0.0,0.09592147832580451,"contact release time minus contact press time, ms"
+tap,TapFinalGlobalLocationX_kurt,screen_geometry,TapFinalGlobalLocationX,28.5,0.0,0.0728625073235647,see base signal
+tap,TapFinalGlobalLocationY_kurt,screen_geometry,TapFinalGlobalLocationY,28.5,0.0,0.07880591277929098,see base signal
+tap,TapFinalLocalLocationX_kurt,screen_geometry,TapFinalLocalLocationX,28.5,0.0,0.09356369727266015,see base signal
+tap,TapFinalLocalLocationY_kurt,screen_geometry,TapFinalLocalLocationY,28.5,0.0,0.07380187160873956,see base signal
+tap,TapGlobalMovementX_kurt,pixel_scale,TapGlobalMovementX,22.5,1.1111111111111112,0.22579360762958922,"x displacement during contact, global frame, px"
+tap,TapGlobalMovementY_kurt,pixel_scale,TapGlobalMovementY,22.5,1.1111111111111112,0.230118128640607,"y displacement during contact, global frame, px"
+tap,TapInitialGlobalLocationX_kurt,screen_geometry,TapInitialGlobalLocationX,28.5,0.0,0.12477966704085268,see base signal
+tap,TapInitialGlobalLocationY_kurt,screen_geometry,TapInitialGlobalLocationY,28.5,0.0,0.07286304633717361,see base signal
+tap,TapInitialLocalLocationX_kurt,screen_geometry,TapInitialLocalLocationX,28.5,0.0,0.08958981771019943,see base signal
+tap,TapInitialLocalLocationY_kurt,screen_geometry,TapInitialLocalLocationY,28.5,0.0,0.06670650667825923,see base signal
+tap,TapLocalMovementX_kurt,pixel_scale,TapLocalMovementX,22.5,1.1111111111111112,0.2325485073091309,"x displacement during contact, target-local frame, px"
+tap,TapLocalMovementY_kurt,pixel_scale,TapLocalMovementY,22.5,1.1111111111111112,0.22083844279823994,"y displacement during contact, target-local frame, px"
+tap,TapRepeatRate/2Seconds_kurt,behaviour,TapRepeatRate/2Seconds,28.0,0.0,0.26062772959466046,count of taps within a trailing 2-second window
+tap,TapSpeed_kurt,pixel_scale,TapSpeed,1.0,73.33333333333333,0.10294424025630483,"tap displacement / contact duration, px per ms"
+tap,_targetSizeAre_kurt,app_layout,_targetSizeAre,2.0,38.88888888888889,0.1878712207555888,"on-screen area of the tap target, px^2 (set by app layout)"
+tap,normalizedX_kurt,screen_geometry,normalizedX,28.5,0.0,0.12477970333400208,"TapFinalGlobalLocationX / screen width, dimensionless"
+tap,normalizedY_kurt,screen_geometry,normalizedY,28.5,0.0,0.07286304649923198,"TapFinalGlobalLocationY / screen height, dimensionless"
+tap,tapDrift_kurt,pixel_scale,tapDrift,28.5,0.0,0.09954392160616087,"|p_release - p_press| within one contact, px"
+tap,tod_hour_norm,clock,tod_hour_norm,19.0,0.0,0.4053604295418776,clock feature derived from session start time
+tap,tod_hour_sin,clock,tod_hour_sin,19.0,0.0,0.3739338042121414,clock feature derived from session start time
+tap,tod_hour_cos,clock,tod_hour_cos,19.0,0.0,0.3482856292689637,clock feature derived from session start time
+tap,tod_is_night,clock,tod_is_night,2.0,48.888888888888886,0.44184476540772377,clock feature derived from session start time
+tap,tod_weekday,clock,tod_weekday,4.0,0.0,0.3014603086967819,clock feature derived from session start time

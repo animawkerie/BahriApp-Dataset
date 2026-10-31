@@ -1,0 +1,18 @@
+original_descriptor,bahriapp_column,available
+stroke duration,duration,True
+direct end-to-end distance,distance,True
+mean resultant length / path length,SN Swipe Path Length,True
+direction of end-to-end line (angle),angle,True
+largest deviation from end-to-end line (curvature),SN Swipe Path Curvature,True
+ratio direct distance to trajectory length (straightness),straightness,True
+average velocity,speed,True
+mean acceleration,acceleration,True
+deceleration,deceleration,True
+jerk / mid-stroke derivative,jerk,True
+velocity variability,movementVariability,True
+start x,initialX,True
+start y,initialY,True
+stop x,endX,True
+stop y,endY,True
+finger orientation,fingerOrientation,True
+stroke length,SN Swipe Length,True

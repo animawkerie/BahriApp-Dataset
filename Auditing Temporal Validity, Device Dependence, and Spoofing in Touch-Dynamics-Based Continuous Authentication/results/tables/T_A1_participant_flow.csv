@@ -1,0 +1,11 @@
+modality,step,reason,events,sessions,participants,removed_events,removed_participants
+swipe,00 raw,-,51895,,231,0,0
+swipe,01 event QC,non-finite feature value,51895,3488.0,231,0,0
+swipe,02 session QC,session with <3 events,51890,3484.0,230,5,1
+swipe,03 duplicate QC,byte-identical duplicate row,51890,3484.0,230,0,0
+tap,00 raw,-,111973,,252,0,0
+tap,01 event QC,non-finite feature value,111971,4150.0,252,2,0
+tap,02 session QC,session with <3 events,111754,4007.0,245,217,7
+tap,03 duplicate QC,byte-identical duplicate row,111741,4007.0,245,13,0
+swipe,04 enrolment,<10 valid sessions,44835,3011.0,72,7055,158
+tap,04 enrolment,<10 valid sessions,102495,3480.0,90,9246,155

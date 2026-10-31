@@ -1,0 +1,3 @@
+defect,present_in_published_release,present_in_analysed_copy,origin
+D1 tap sessionId precision loss,True,True,PRESENT IN THE PUBLISHED RELEASE — a defect in the released data file
+D2 datetime unit assumption,False,True,IMPLEMENTATION ERROR IN THE ANALYSIS CODE — not a property of the released file

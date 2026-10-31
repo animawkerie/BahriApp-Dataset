@@ -1,0 +1,3 @@
+modality,path,session_key,key_candidates,raw_events,raw_participants
+swipe,/home/claude/data_repo/BahriApp-Dataset/Swipe Data.csv,sessionId,"{""sessionId"": {""n"": 3488, ""one_start"": 1, ""one_end"": 1}, ""startTime"": {""n"": 3487, ""one_start"": 1, ""one_end"": 2}}",51895,231
+tap,/home/claude/data_repo/BahriApp-Dataset/Tap Data.csv,startTime,"{""sessionId"": {""n"": 1161, ""one_start"": 53, ""one_end"": 53}, ""startTime"": {""n"": 4150, ""one_start"": 1, ""one_end"": 1}}",111973,252

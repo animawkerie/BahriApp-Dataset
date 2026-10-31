@@ -1,0 +1,2 @@
+item,status,reason,what_would_settle_it
+external cross-dataset evaluation,NOT EXECUTED,"No suitable external public touch-dynamics corpus is available in this environment, and none was downloaded or synthesised. The cross-dataset generalisability of the protocol and device-proxy findings therefore remains untested.","Re-running this same pipeline on a public corpus that publishes per-stroke descriptors and session timestamps, e.g. a corpus with contiguous multi-day collection per participant."

@@ -1,0 +1,9 @@
+modality,arm,n_classes_in_model,n_test_sessions,overall_accuracy,train_accuracy,mean_acc_on_common_users,n_common_users
+swipe,A1 full cohort + fraction sizes,72,451,86.47450110864744,100.0,78.21969696969695,66
+swipe,A2 day-eligible + fraction sizes,66,423,86.52482269503547,100.0,77.76635401635401,66
+swipe,A3 day-eligible + day sizes,66,424,52.12264150943396,100.0,64.7095208032708,66
+swipe,A4 day-eligible + day sizes + day ordering,66,424,52.12264150943396,100.0,64.7095208032708,66
+tap,A1 full cohort + fraction sizes,90,525,63.42857142857142,100.0,51.927008177008176,78
+tap,A2 day-eligible + fraction sizes,78,461,64.20824295010846,100.0,56.32881007881007,78
+tap,A3 day-eligible + day sizes,78,408,42.40196078431372,100.0,46.75632622859814,78
+tap,A4 day-eligible + day sizes + day ordering,78,408,42.40196078431372,100.0,46.75632622859814,78

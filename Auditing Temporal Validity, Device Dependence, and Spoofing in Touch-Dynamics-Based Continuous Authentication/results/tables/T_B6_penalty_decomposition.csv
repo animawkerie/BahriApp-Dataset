@@ -1,0 +1,9 @@
+comparison,n_users,mean_diff_pp,median_diff_pp,ci_lo,ci_hi,users_better,users_worse,users_tied,wilcoxon_p,cohens_dz,ci_excludes_zero,modality,component,arm_a,arm_b
+swipe|cohort shrink (72->66 identities),66,0.4533429533429534,0.0,-2.710738335738335,3.653348965848965,6,6,54,0.9753586335921216,0.0336509489992033,False,swipe,cohort shrink (72->66 identities),A1 full cohort + fraction sizes,A2 day-eligible + fraction sizes
+swipe|partition-size change,66,13.056833213083214,0.0,4.937231316137567,21.8238354527417,20,11,35,0.0573798820146709,0.3558349051910011,True,swipe,partition-size change,A2 day-eligible + fraction sizes,A3 day-eligible + day sizes
+swipe|day ordering,66,0.0,0.0,0.0,0.0,0,0,66,1.0,,False,swipe,day ordering,A3 day-eligible + day sizes,A4 day-eligible + day sizes + day ordering
+swipe|TOTAL manuscript 'day penalty',66,13.510176166426168,0.0,4.894362148268399,22.5065517526455,22,11,33,0.0280527858146582,0.3568173805734618,True,swipe,TOTAL manuscript 'day penalty',A1 full cohort + fraction sizes,A4 day-eligible + day sizes + day ordering
+tap|cohort shrink (90->78 identities),78,-4.4018019018019015,0.0,-8.940150127650128,-0.4609302734302761,8,18,52,0.081317978452755,-0.2296854382935857,True,tap,cohort shrink (90->78 identities),A1 full cohort + fraction sizes,A2 day-eligible + fraction sizes
+tap|partition-size change,78,9.572483850211936,0.0,1.9096510972629024,17.316241095087246,25,18,35,0.1080830220096473,0.2762722709499595,True,tap,partition-size change,A2 day-eligible + fraction sizes,A3 day-eligible + day sizes
+tap|day ordering,78,0.0,0.0,0.0,0.0,0,0,78,1.0,,False,tap,day ordering,A3 day-eligible + day sizes,A4 day-eligible + day sizes + day ordering
+tap|TOTAL manuscript 'day penalty',78,5.170681948410035,0.0,-2.9139385882453874,13.700969885395194,23,21,34,0.4764006890279615,0.1369135589099323,False,tap,TOTAL manuscript 'day penalty',A1 full cohort + fraction sizes,A4 day-eligible + day sizes + day ordering
