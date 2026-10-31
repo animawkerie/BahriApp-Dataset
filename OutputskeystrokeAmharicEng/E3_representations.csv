@@ -1,0 +1,9 @@
+representation,condition,EER,CI,n_users
+R1_session_aggregates,AA,0.242,"[0.205,0.283]",100
+R1_session_aggregates,EE,0.244,"[0.211,0.278]",100
+R1_session_aggregates,AE,0.368,"[0.328,0.409]",100
+R1_session_aggregates,EA,0.381,"[0.343,0.421]",100
+R2_key_digraph_profiles,AA,0.265,"[0.228,0.305]",100
+R2_key_digraph_profiles,EE,0.221,"[0.186,0.258]",100
+R2_key_digraph_profiles,AE,0.371,"[0.336,0.404]",100
+R2_key_digraph_profiles,EA,0.363,"[0.332,0.393]",100

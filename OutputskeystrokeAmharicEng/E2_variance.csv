@@ -1,0 +1,4 @@
+channel,n,user,language,concept,residual,user_over_language
+hold,2355,0.664,0.006,0.003,0.328,120.681
+flight,2355,0.371,0.204,0.023,0.402,1.816
+interkey,2355,0.378,0.193,0.021,0.408,1.953

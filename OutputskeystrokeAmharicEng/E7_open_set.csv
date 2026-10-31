@@ -1,0 +1,5 @@
+condition,impostors,EER,CI,n_users
+EE,known_impostors,0.076,"[0.056,0.096]",72
+EE,unseen_impostors,0.086,"[0.059,0.119]",72
+AE,known_impostors,0.308,"[0.253,0.363]",89
+AE,unseen_impostors,0.316,"[0.260,0.374]",89
