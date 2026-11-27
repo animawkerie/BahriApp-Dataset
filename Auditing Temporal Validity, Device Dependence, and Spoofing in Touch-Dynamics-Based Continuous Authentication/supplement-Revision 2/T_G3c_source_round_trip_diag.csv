@@ -1,0 +1,5 @@
+modality,protocol,raw_train_rows_violating,rescaled_train_rows_violating,n_train,max_relative_violation_rescaled,median_relative_violation_among_violating
+swipe,random,477,3,2109,5.911204326025654e-08,5.911204326025654e-08
+swipe,session,463,41,2109,8.174355912160536e-07,5.756585252925106e-08
+tap,random,231,5,2430,1.0430813546236095e-07,6.811959707420101e-08
+tap,session,240,4,2430,4.768373855768004e-07,2.488495054464579e-07
